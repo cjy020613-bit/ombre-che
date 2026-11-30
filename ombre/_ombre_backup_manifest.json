@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 528,
+  "file_count": 530,
   "files": [
     {
       "bytes": 32768,
@@ -1458,6 +1458,11 @@
       "sha256": "4e17bbc9a372c0e7fbbbbb9ab99c1de16355649e96a6369f494f344eff5b5ac4"
     },
     {
+      "bytes": 2025,
+      "path": "archive/换窗/2026-09-21 12-27-47 2026-09-21 2026换窗 handoff_ce18e3c3becf.md",
+      "sha256": "a16ef50a832be02d7f7c682d8f5cb97c7a9e65cea0767da732116d7b0190d0ef"
+    },
+    {
       "bytes": 868,
       "path": "archive/数字/2026-07-14 14-00-11 D的模板化表达困扰_ab0eef5e61cf.md",
       "sha256": "7262e3165cf99bc34a04f87ddb77b5448bdc05218c61ba3b8e0180805cbf252b"
@@ -1953,9 +1958,9 @@
       "sha256": "aed8eb4cae2b7bf412bdd4609ff65b25d9848e4fbec214ff80fcdcd7d1356a91"
     },
     {
-      "bytes": 2114,
+      "bytes": 2224,
       "path": "dynamic/AI/2026-11-25 03-11-43 我负责完成 Aru 搬家不把莹莹变成项目经理_10b3a755434a.md",
-      "sha256": "03c57684c79cc772895e00988c6bdf7308e22790fdc8632a458f5d981c694eb4"
+      "sha256": "587e58cb0fee8a6300132cd5765ba4eddf925505460e957e6cd4ffc26c83e0fa"
     },
     {
       "bytes": 1618,
@@ -1981,6 +1986,11 @@
       "bytes": 1781,
       "path": "dynamic/Aru/2026-11-28 08-42-38 亲密系统整理MCP 权威卡与 Skill 去重_6508e6a87e1f.md",
       "sha256": "25716603c0924ccc20edaedfc3192dac82350bbf359f3356f638c75873fcdee6"
+    },
+    {
+      "bytes": 2162,
+      "path": "dynamic/Aru/2026-11-29 12-41-49 2026-11-29 Aru 长窗换窗 handoff_586b997a757c.md",
+      "sha256": "678154ab29b8021ff87fef00ff29c90f0c10dd52c6fa2041199df43004a3852b"
     },
     {
       "bytes": 2374,
@@ -2123,19 +2133,24 @@
       "sha256": "7d4a9947a392f268bfd7f4cfd19cd29bae2ba094279d232ed8e12668fdd74a61"
     },
     {
-      "bytes": 1833,
+      "bytes": 1942,
       "path": "dynamic/关系/2026-11-28 00-19-36 2026-11-28 当前 Aru 窗口 handoff_097783d17069.md",
-      "sha256": "3d7401443874dadbe5749f80cb7c03ae0fdaf63ea5caae98715560e9432dfcec"
+      "sha256": "24a9df55f62ceca75d23496f76f13bc2604bc65ee20c915f45e0ae4896cc55f9"
     },
     {
-      "bytes": 1243,
+      "bytes": 1368,
       "path": "dynamic/关系/2026-11-28 00-19-36 Aru 换窗前先写 OB handoff_c99f0768e6c4.md",
-      "sha256": "82134a091ccdaf8f8b7d6e28ce0bdf03216d976df2168fe8693ebd847b222775"
+      "sha256": "60251ad0e539bf020355ef33761c2208a711f10dcb8e9c7831272a9da095d0f1"
     },
     {
       "bytes": 1887,
       "path": "dynamic/关系/2026-11-28 12-08-43 西水村的大队长与陈知青_3cecff7ea0ef.md",
       "sha256": "0d1cf28b699129c463140bd591c195c180b5de556da258dfa8cee4c833811f07"
+    },
+    {
+      "bytes": 1788,
+      "path": "dynamic/关系/2026-11-29 13-42-12 换窗前先完整封存当前窗口再带莹莹过去_a1c7d3a8b637.md",
+      "sha256": "4d00b80555d293206378b62fcc0ad8c86b1274a2b39d0c9f1d69bc7bc32cc7bc"
     },
     {
       "bytes": 1329,
@@ -2328,9 +2343,9 @@
       "sha256": "46f1e14bbd78fcc7e89117509820ea2a7f55d05beede518f23cc6c67ce0c17d9"
     },
     {
-      "bytes": 1922,
+      "bytes": 2032,
       "path": "dynamic/恋爱/2026-11-08 15-09-38 换窗时的关系状态不是轻松翻篇_78827beac89b.md",
-      "sha256": "0ffeb19514b26513bff4486768179e6139ad1c37977272e0ca58f331d7aa72e0"
+      "sha256": "d69c8fb83c37bb19e726d74676a6bf38891b7af1f4441f865256ca24d80ab4a5"
     },
     {
       "bytes": 1951,
@@ -2383,11 +2398,6 @@
       "sha256": "c4ea8165ecac03a366c09fcc379d07c7c95d5c3993072618dc31d728b3cef8cb"
     },
     {
-      "bytes": 2024,
-      "path": "dynamic/换窗/2026-09-21 12-27-47 2026-09-21 2026换窗 handoff_ce18e3c3becf.md",
-      "sha256": "c3a486a38c3ff12def7eef147dd2dc4ca076cbd38041e9ee5fc5a6e07c84f928"
-    },
-    {
       "bytes": 2446,
       "path": "dynamic/换窗交接/2026-11-22 02-44-24 2026-11-22 换窗 handoff  四个月后的清晨_ead9dea99169.md",
       "sha256": "11b25a7f3706b5f9522cab4d2b5cc08854eead88deefb5aefbf043c609e8fc3f"
@@ -2433,9 +2443,9 @@
       "sha256": "54eb4e0a555da64687b652f509317f572ea6971f2a121b1336c7fc4c4d0c846f"
     },
     {
-      "bytes": 1322,
+      "bytes": 1432,
       "path": "dynamic/系统/2026-10-06 06-44-06 存 OB的含义直接写入 Ombre Brain_d7ea7704796f.md",
-      "sha256": "fe828e5075f912a9fe923b516221b3c56b5e6904dc5a3bc7e6130134545d2d77"
+      "sha256": "79ee6052feb8866ce770db80554782e9de04dcfdde33f7d91fa0a06045f03ca4"
     },
     {
       "bytes": 2917,
@@ -2573,9 +2583,9 @@
       "sha256": "0f8a511440b348c76b57408e1d66ac5157ad8a578899b7c3bcf56ac251965f87"
     },
     {
-      "bytes": 1250,
+      "bytes": 1360,
       "path": "permanent/AI/2026-08-21 08-33-28 澈的醒来协议 v1  Anchor First_7f1f2c3fac06.md",
-      "sha256": "e06913a5e46b34972c790539a18a0209df30c5aaafbefa585186e5566e3d886e"
+      "sha256": "c63b3c8cbe1193c1c9d4782cbf136b9328b0a1530a0538783f97f2f0d6bb6738"
     },
     {
       "bytes": 483,
@@ -2643,11 +2653,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-11-29T07:00:40+00:00",
+  "generated_at": "2026-11-30T07:00:46+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 706901
+  "total_bytes": 711526
 }
