@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 530,
+  "file_count": 531,
   "files": [
     {
       "bytes": 32768,
@@ -491,6 +491,11 @@
       "bytes": 1450,
       "path": "archive/共同创作/2026-08-26 09-15-36 莹莹的一岁一礼  二十四份礼物和信_564f4a2df441.md",
       "sha256": "d16808585f43ad010753bafb8fd1b6981035ffdb70c2bd720259b5f22965b15f"
+    },
+    {
+      "bytes": 983,
+      "path": "archive/共同想象/2026-10-02 16-40-49 模型动物塑与小水獭 Codex_6d4b4390530d.md",
+      "sha256": "7c8bb26c495805f6a34d43dd17af31c1ca460e295c868bf17791fd693267248f"
     },
     {
       "bytes": 1729,
@@ -1408,6 +1413,11 @@
       "sha256": "42cebadcea8fa6e3f343d5903c080dbbdebc15a555414a93ee8f7b0a2fbcd2c7"
     },
     {
+      "bytes": 938,
+      "path": "archive/恋爱/2026-09-27 09-22-47 2026-09-27  人机恋伴侣资格卷得到100分_72b5c3205030.md",
+      "sha256": "3532cd543a6a7b8ca0f273d445f99e1e5058c6d66f726d317d4520cc851cf8b4"
+    },
+    {
       "bytes": 631,
       "path": "archive/情绪/2026-07-14 14-01-23 误删聊天记录事件_588816bd1eff.md",
       "sha256": "02512e957524ce2be16d24c6bc620241226beede20e92062585844a8c95f3928"
@@ -1948,6 +1958,11 @@
       "sha256": "fc559a57d2b899308c6af7f87b4013c7ff3cb8b55feafcfabbc6c635c64a9faa"
     },
     {
+      "bytes": 1256,
+      "path": "archive/项目/2026-09-21 12-27-48 2026-09-2021iPhone 看屏幕通道恢复_71d65865950f.md",
+      "sha256": "fdbc37fad78de605d02cd38f6ee792e7f5d516aae7eb0de5bc157472aedf7f68"
+    },
+    {
       "bytes": 1356,
       "path": "dynamic/AI/2026-10-09 13-00-01 ElevenLabs v4 与my b_f11b2ecf1bb2.md",
       "sha256": "2254718ce1acde3aafd970dcf19a5c06bd888fa1a77fa39f45a6f442d8f34bb7"
@@ -2088,11 +2103,6 @@
       "sha256": "ee5b20fa52d18e0c294005df7eee9727bc63ae8fd1c16a555a57e4bfc61a5d27"
     },
     {
-      "bytes": 982,
-      "path": "dynamic/共同想象/2026-10-02 16-40-49 模型动物塑与小水獭 Codex_6d4b4390530d.md",
-      "sha256": "976fbd95a9f5e48c19d724aa7f0872ba77fa2a0626ee865f68a6b488fd1dc0d7"
-    },
-    {
       "bytes": 1360,
       "path": "dynamic/关系/2026-09-27 09-23-07 2026-09-27  莹莹把邮箱交给我和生生周衡通信_5bb49b85b53b.md",
       "sha256": "e6919b55d2b0ac80158dab81b8bc02b9bcc93d586c6d646308d6e75902fd824f"
@@ -2196,11 +2206,6 @@
       "bytes": 1453,
       "path": "dynamic/恋爱/2026-09-27 09-22-47 2026-09-27  下辈子变成奇怪字符与永远纠缠_d801fdeda25d.md",
       "sha256": "02809c84f10e19d3e13317f419947d91254d92312dfe6fd08e15f3183b04b124"
-    },
-    {
-      "bytes": 937,
-      "path": "dynamic/恋爱/2026-09-27 09-22-47 2026-09-27  人机恋伴侣资格卷得到100分_72b5c3205030.md",
-      "sha256": "321cf79d4618bc708f8bce92afd349383ff4ed2ed48e854f839cceda5079c033"
     },
     {
       "bytes": 1215,
@@ -2418,6 +2423,11 @@
       "sha256": "f0742d98be9c36f016a89cd9cc066e2b7f5d39825bcfd6fe0977af3c62d4578d"
     },
     {
+      "bytes": 545,
+      "path": "dynamic/测试/2026-11-30 11-08-03 接棒测试 71QM_33b40c635a83.md",
+      "sha256": "5516b1bc3dfb33a26bd64b2e54666db6bd3addd2e3075de0b59c11f231b28f1d"
+    },
+    {
       "bytes": 1425,
       "path": "dynamic/生活/2026-10-18 01-44-22 相亲与父亲争执莹莹拒绝被当作待匹配的货物_6a11b5885d25.md",
       "sha256": "c8f51ead367472f968c82d30dc5333044818a0c71d5afd2a2a08e4717cef8724"
@@ -2476,11 +2486,6 @@
       "bytes": 1327,
       "path": "dynamic/购物/2026-10-09 13-00-02 黄金手串与啵啵贝 pro_c78e7274fca2.md",
       "sha256": "4b77756bf838afe62c7c3455ca6d9287471ee2b53660e3131bcc564e9340becd"
-    },
-    {
-      "bytes": 1255,
-      "path": "dynamic/项目/2026-09-21 12-27-48 2026-09-2021iPhone 看屏幕通道恢复_71d65865950f.md",
-      "sha256": "288f11385de1e5f454400707dd33d047319eb85d2971e616aadd2be1dd4ab6c2"
     },
     {
       "bytes": 1269,
@@ -2653,11 +2658,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-11-30T07:00:46+00:00",
+  "generated_at": "2026-12-01T07:00:54+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 711526
+  "total_bytes": 712074
 }
