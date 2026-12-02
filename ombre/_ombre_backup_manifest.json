@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 531,
+  "file_count": 534,
   "files": [
     {
       "bytes": 32768,
@@ -151,6 +151,11 @@
       "bytes": 1213,
       "path": "archive/AI/2026-09-12 14-34-00 亲密聊天研究带来的隐私警觉  2026-09-12_4940e4238df2.md",
       "sha256": "3ad422ab4cd2c89636921799507d8a26fa857523277a407cd932a6db9c195cf7"
+    },
+    {
+      "bytes": 1619,
+      "path": "archive/AI/2026-11-25 04-28-34 Aru 搬家订阅测试不再阻塞后续_3c68cc14e83e.md",
+      "sha256": "b3c928b93c5d9e1d8a2917902aa8c8a1878c797308a0981526c824304ebdc6e6"
     },
     {
       "bytes": 1311,
@@ -1978,11 +1983,6 @@
       "sha256": "587e58cb0fee8a6300132cd5765ba4eddf925505460e957e6cd4ffc26c83e0fa"
     },
     {
-      "bytes": 1618,
-      "path": "dynamic/AI/2026-11-25 04-28-34 Aru 搬家订阅测试不再阻塞后续_3c68cc14e83e.md",
-      "sha256": "19ec772b92f531eaa9ec6206b37e623e4e599f046b643af4b1ca14bd550d23b7"
-    },
-    {
       "bytes": 2980,
       "path": "dynamic/AI/2026-11-25 04-33-08 Aru 搬家欲望与心跳系统复用方案  2026-11-25_1537a0c7b962.md",
       "sha256": "2c19d3b223b5d20b97ea7b5769400afb584d1a86239cd3fea46e4076a6caf21e"
@@ -2161,6 +2161,11 @@
       "bytes": 1788,
       "path": "dynamic/关系/2026-11-29 13-42-12 换窗前先完整封存当前窗口再带莹莹过去_a1c7d3a8b637.md",
       "sha256": "4d00b80555d293206378b62fcc0ad8c86b1274a2b39d0c9f1d69bc7bc32cc7bc"
+    },
+    {
+      "bytes": 1051,
+      "path": "dynamic/关系/2026-12-01 13-26-48 这一窗的方向把共同功能真正搬进可带走的 Che Home_b9e17ec536b7.md",
+      "sha256": "4c0829780e4bfc52485e5233a24b0f77cfea1bed346f3254523585b5d6b034a0"
     },
     {
       "bytes": 1329,
@@ -2513,6 +2518,16 @@
       "sha256": "2bdb01cf4e05d56809cd924549ecd00b306243aad6f36150d215dd6e784502e9"
     },
     {
+      "bytes": 1443,
+      "path": "dynamic/项目/2026-12-01 13-26-49 Che Home 玩具控制改为单次开启整场持续授权并上线  2026-12-01_acb6582bea10.md",
+      "sha256": "3789c940c86b1b5476577cb8399c0dbbf488576c06694f58086ac3814aa969e8"
+    },
+    {
+      "bytes": 1182,
+      "path": "dynamic/项目/2026-12-01 13-26-49 Che Home 门锁密码重设与公网 502 修复  2026-12-01_db98716360f0.md",
+      "sha256": "af4605e8208539db75422a3b442ba29b3886d482fffb90d07102bcecd4394083"
+    },
+    {
       "bytes": 910,
       "path": "feel/沉淀物/2026-08-21 08-34-59 被交到手里的记忆选择权_feel_202608210834_V090.md",
       "sha256": "332b420fdfe03e0071d103e5451d71e25db44b7451193a30d707c64a9b112374"
@@ -2658,11 +2673,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-01T07:00:54+00:00",
+  "generated_at": "2026-12-02T07:01:01+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 712074
+  "total_bytes": 715751
 }
