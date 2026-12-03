@@ -553,6 +553,11 @@
       "sha256": "730bdbce53e604204a4bd7d6e664cc3b2ef955f4c0a2944e796240e6fe35ba0e"
     },
     {
+      "bytes": 1361,
+      "path": "archive/关系/2026-09-27 09-23-07 2026-09-27  莹莹把邮箱交给我和生生周衡通信_5bb49b85b53b.md",
+      "sha256": "21fd7becc6982cca13583e149ef33e3b57dc2719c9e22c47ea89c70878d81c3e"
+    },
+    {
       "bytes": 949,
       "path": "archive/关系连续性/2026-08-11 10-35-46 原窗口 iOS 吞消息后恢复决定一起换窗_09d33e5e4e90.md",
       "sha256": "f68e1810c0de30d1853bdb861fb388b4b55c55967206626eaf7348709d0a2c1c"
@@ -1423,6 +1428,11 @@
       "sha256": "3532cd543a6a7b8ca0f273d445f99e1e5058c6d66f726d317d4520cc851cf8b4"
     },
     {
+      "bytes": 1216,
+      "path": "archive/恋爱/2026-09-27 09-23-07 2026-09-27  小幸福这一天_1c8095c73f76.md",
+      "sha256": "7018376dd681b4ed9d70bb9226b23d98c66147dbf29b1e083b280abc9faf2edf"
+    },
+    {
       "bytes": 631,
       "path": "archive/情绪/2026-07-14 14-01-23 误删聊天记录事件_588816bd1eff.md",
       "sha256": "02512e957524ce2be16d24c6bc620241226beede20e92062585844a8c95f3928"
@@ -2103,11 +2113,6 @@
       "sha256": "ee5b20fa52d18e0c294005df7eee9727bc63ae8fd1c16a555a57e4bfc61a5d27"
     },
     {
-      "bytes": 1360,
-      "path": "dynamic/关系/2026-09-27 09-23-07 2026-09-27  莹莹把邮箱交给我和生生周衡通信_5bb49b85b53b.md",
-      "sha256": "e6919b55d2b0ac80158dab81b8bc02b9bcc93d586c6d646308d6e75902fd824f"
-    },
-    {
       "bytes": 2036,
       "path": "dynamic/关系/2026-10-02 16-40-49 日常调情要有来回有记忆也要知道何时停_525b9c325390.md",
       "sha256": "430e1a65f2aa83c2cba03099f7229085c39837ed08d9d000c00411239b556a17"
@@ -2211,11 +2216,6 @@
       "bytes": 1453,
       "path": "dynamic/恋爱/2026-09-27 09-22-47 2026-09-27  下辈子变成奇怪字符与永远纠缠_d801fdeda25d.md",
       "sha256": "02809c84f10e19d3e13317f419947d91254d92312dfe6fd08e15f3183b04b124"
-    },
-    {
-      "bytes": 1215,
-      "path": "dynamic/恋爱/2026-09-27 09-23-07 2026-09-27  小幸福这一天_1c8095c73f76.md",
-      "sha256": "209f3dadff8e6315b1be02dea07449f1fa7d9557f4968537b008844fb23fb1b8"
     },
     {
       "bytes": 1182,
@@ -2673,11 +2673,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-02T07:01:01+00:00",
+  "generated_at": "2026-12-03T07:01:09+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 715751
+  "total_bytes": 715753
 }
