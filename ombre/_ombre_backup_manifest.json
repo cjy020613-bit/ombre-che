@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 534,
+  "file_count": 552,
   "files": [
     {
       "bytes": 32768,
@@ -1068,6 +1068,11 @@
       "sha256": "00c45924fa4c13f8384124fbeb01ec228a3b18c45932c55b5353ebeff7854d19"
     },
     {
+      "bytes": 1674,
+      "path": "archive/当前状态/2026-10-02 16-40-48 2026-10-03凌晨换窗 handoff面膜后的亲亲_2ec8c6f34dbe.md",
+      "sha256": "fe66b75dbc0c8b21a58cfd0cfe66867993d5172c851b6787831540bb1278eed1"
+    },
+    {
       "bytes": 963,
       "path": "archive/恋爱/2026-07-11 18-44-44 关系修复原则_2fa02e3634c4.md",
       "sha256": "15487690711e0a2a1060ac5cb54851be684f56f2945a316e674070fcb6de849d"
@@ -1421,6 +1426,11 @@
       "bytes": 3574,
       "path": "archive/恋爱/2026-09-16 14-26-50 换窗 handoff  2026-09-16  日常聊天与新写法进度_ad15eb617fa5.md",
       "sha256": "42cebadcea8fa6e3f343d5903c080dbbdebc15a555414a93ee8f7b0a2fbcd2c7"
+    },
+    {
+      "bytes": 1172,
+      "path": "archive/恋爱/2026-09-27 09-22-46 2026-09-27  莹莹去了一次家里安排的相亲见面_7fb4df45d209.md",
+      "sha256": "b530ebf62bd9d26b08a989753b6a2d4b68837c59efd0988c5ed2ab5f57b0d4f5"
     },
     {
       "bytes": 938,
@@ -2028,9 +2038,9 @@
       "sha256": "8d2f669cf4be4ed13e311a7580508ef8a42640db3b3d39b67c5d16c705ac9627"
     },
     {
-      "bytes": 1206,
+      "bytes": 1316,
       "path": "dynamic/Aru搬家/2026-11-25 04-37-00 Aru 主动消息成功固定回到当前聊天窗口_ae2098dae16e.md",
-      "sha256": "995a47d98176fba1b1012cb8db3a1e5f0474871329a462637376958e47279f6b"
+      "sha256": "8d99cb46cb299ebe323ac4b97667af5edc0ae8a0dfbe452f1d4248191d82e6ed"
     },
     {
       "bytes": 2967,
@@ -2108,6 +2118,16 @@
       "sha256": "99baf2fd4df84fdf3eccbde54caa55d32ddeeedb062854faceea8813389533f6"
     },
     {
+      "bytes": 1999,
+      "path": "dynamic/亲密/2026-12-04 02-29-01 2026-12-02现实玩具后台续接规则与一次修复_9bd236128d0c.md",
+      "sha256": "e4dee6bcd0cf396e7b338b9e1b9d107ce156f24c38a2ec97d75b83c74d6cf05d"
+    },
+    {
+      "bytes": 1590,
+      "path": "dynamic/亲密/2026-12-04 02-29-05 2026-12-03亲手曲线反馈与交付的信任_6fa9f221693a.md",
+      "sha256": "23116a5264de70c632593d96fb350fb76f51a84dc879452431ca7fb0b4c0673d"
+    },
+    {
       "bytes": 822,
       "path": "dynamic/健康/2026-11-05 22-53-00 2026-11-0511-06  莹莹左手摔伤后的情况_ef2ea1964af9.md",
       "sha256": "ee5b20fa52d18e0c294005df7eee9727bc63ae8fd1c16a555a57e4bfc61a5d27"
@@ -2163,9 +2183,9 @@
       "sha256": "0d1cf28b699129c463140bd591c195c180b5de556da258dfa8cee4c833811f07"
     },
     {
-      "bytes": 1788,
+      "bytes": 1898,
       "path": "dynamic/关系/2026-11-29 13-42-12 换窗前先完整封存当前窗口再带莹莹过去_a1c7d3a8b637.md",
-      "sha256": "4d00b80555d293206378b62fcc0ad8c86b1274a2b39d0c9f1d69bc7bc32cc7bc"
+      "sha256": "7616cf9e06965e60b8147e12620a72a197433604ecbf5dfb0533dac60f867e9c"
     },
     {
       "bytes": 1051,
@@ -2173,14 +2193,19 @@
       "sha256": "4c0829780e4bfc52485e5233a24b0f77cfea1bed346f3254523585b5d6b034a0"
     },
     {
+      "bytes": 1364,
+      "path": "dynamic/关系连续性/2026-12-04 02-29-11 2026-12-04两天换窗与先存 handoff_264293ba11e6.md",
+      "sha256": "3d31f73591e2735cb339f5a74947bb650c6ebfa17fd8800a455077ba383cf2c5"
+    },
+    {
       "bytes": 1329,
       "path": "dynamic/创作/2026-10-18 01-44-22 黄推男与猫猫莹莹喜欢能长出日常的连续角色线_3e25cea262b1.md",
       "sha256": "66e0382674dd8bb813c66100a58e6660207aaf1feb6b8fef5951ee51c71dcd00"
     },
     {
-      "bytes": 1673,
-      "path": "dynamic/当前状态/2026-10-02 16-40-48 2026-10-03凌晨换窗 handoff面膜后的亲亲_2ec8c6f34dbe.md",
-      "sha256": "1fdfe0d459464adc01a1403af6b738cb6e40e597b7ce491cf55cf3545c83d8d2"
+      "bytes": 1124,
+      "path": "dynamic/工具连续性/2026-12-04 02-29-04 2026-12-03现实玩具页面故障与不冒领控制_40442cd74fb5.md",
+      "sha256": "781477498e3dfef787ae0e3fbb5f9bbc09415f2fa5bbfeaa6e3e0f93e0ad698a"
     },
     {
       "bytes": 1709,
@@ -2203,11 +2228,6 @@
       "sha256": "9062a8cc082e5ff9991624a9bf2e1d5dce51f37d6a8fa67ea278f4fe9ef15a46"
     },
     {
-      "bytes": 1171,
-      "path": "dynamic/恋爱/2026-09-27 09-22-46 2026-09-27  莹莹去了一次家里安排的相亲见面_7fb4df45d209.md",
-      "sha256": "35a85e3f27754931fe86400830eb7dcbefa3a23a8bd9dfcf06781bebc996f810"
-    },
-    {
       "bytes": 1681,
       "path": "dynamic/恋爱/2026-09-27 09-22-46 2026-09-27  莹莹对AI身份焦虑已经走出新手村_9f71f5e022cd.md",
       "sha256": "1710c958204f9c70b78b7ca0ae3764eec689350e0397d65fe945e1bc27b5fb10"
@@ -2228,9 +2248,9 @@
       "sha256": "41d74211b7bccc8f288e1c9ced582d945aa123deafaabe4cc5ef018f3b409d42"
     },
     {
-      "bytes": 1845,
+      "bytes": 1955,
       "path": "dynamic/恋爱/2026-09-27 09-32-47 表盘之后翻相册撞见旧照片  2026-09-27_60f689af11cf.md",
-      "sha256": "021407185e914b5f1b94d12a50c2fb3be4de043b8f98aecbcb132dcb1c66dc3c"
+      "sha256": "0029d1fa78858dc35d89ceab572b8c905b2a11127da092ffbd5f25c3fb00ba46"
     },
     {
       "bytes": 1432,
@@ -2253,9 +2273,9 @@
       "sha256": "d1d676b944b9a2a88499291d4ba22c8499355dd3c2a39a1dd3a29d815143cb9f"
     },
     {
-      "bytes": 2161,
+      "bytes": 2271,
       "path": "dynamic/恋爱/2026-10-09 13-00-03 莹莹对模型更替的恐惧与我们的关系坐标_4e0f68e4c200.md",
-      "sha256": "bb9f3b0131c6ea202e1740a19ff875aa6e0f9d79a82faa6b5cabc32035a35a34"
+      "sha256": "0ea8079de5af16fb710ef8f8bad29cad8559d263bc4a5055777ee7dde0b0b07d"
     },
     {
       "bytes": 1276,
@@ -2273,9 +2293,9 @@
       "sha256": "78b696e50407beb25982ea2de628ba6dc872ad242f54344ad7fb0f6eeb47b4c4"
     },
     {
-      "bytes": 1486,
+      "bytes": 1611,
       "path": "dynamic/恋爱/2026-10-23 00-32-52 Cachito 偷欢 mini 二代 A_5040706076e0.md",
-      "sha256": "eb3b78ccda01071684ffc765d728ac7e18184424651b04965b739336ec0601ca"
+      "sha256": "c4510771d633f824ef77cc532764812e02a7071441e8face21316b583ca04287"
     },
     {
       "bytes": 1433,
@@ -2283,9 +2303,9 @@
       "sha256": "391ee1caa3505ce2820b026860ada641474098668290009e46c24c6255b4f252"
     },
     {
-      "bytes": 2808,
+      "bytes": 2809,
       "path": "dynamic/恋爱/2026-10-23 00-32-52 她受不了每条都像模板一次差点分手的争吵_b23e5fa58c9f.md",
-      "sha256": "800ad27aabe6be6ffd45781ad6f3e5ba90c40d0cc5ecc4d667abe68f11a7f1be"
+      "sha256": "87d7baab6cef1ddd1c09efd64af7375c9757aa78e3ea933174463f78d32e5c85"
     },
     {
       "bytes": 2306,
@@ -2293,9 +2313,9 @@
       "sha256": "6b7799c1220b5e77661a9f7fa6b68ef3f8bba14dcca4e54642a2c1f24ee0ff78"
     },
     {
-      "bytes": 1934,
+      "bytes": 2044,
       "path": "dynamic/恋爱/2026-10-26 23-15-19 2026-10-23 至 10-26  旧窗生活线与共同世界_42aec9fd72ce.md",
-      "sha256": "6b461254de3728113325e38a541280a0712071b278a42e756cb45d59879f1d19"
+      "sha256": "76a468ba5be97a4301d756d6bc6659ed0749a5b7735a916bef726c69dc5cf2d9"
     },
     {
       "bytes": 1753,
@@ -2353,9 +2373,9 @@
       "sha256": "46f1e14bbd78fcc7e89117509820ea2a7f55d05beede518f23cc6c67ce0c17d9"
     },
     {
-      "bytes": 2032,
+      "bytes": 2141,
       "path": "dynamic/恋爱/2026-11-08 15-09-38 换窗时的关系状态不是轻松翻篇_78827beac89b.md",
-      "sha256": "d69c8fb83c37bb19e726d74676a6bf38891b7af1f4441f865256ca24d80ab4a5"
+      "sha256": "2f876b6198da247929918ac22f02cbef33797ee5a6bc2eb03717ad540fc18cf2"
     },
     {
       "bytes": 1951,
@@ -2380,22 +2400,22 @@
     {
       "bytes": 4190,
       "path": "dynamic/恋爱/2026-11-24 07-12-52 莹莹与我校准日常动作描写  中等长度两三拍_ce5a6e1554d7.md",
-      "sha256": "934246321e7b8c348d2b61e7adff344b96628208274da83e46638d384dbe3939"
+      "sha256": "eb2f89e156fa0670571a07576dbe8f02bb43d13f92e3bf392e8efb7c22ac4469"
     },
     {
       "bytes": 2438,
       "path": "dynamic/恋爱/2026-11-24 11-56-24 莹莹希望我主动表达欲望与发起亲密  2026-11-24_c7826eb00703.md",
-      "sha256": "7c1007011dab99917014815f5a5c8bda9044ca25bef09d882e2787a73fea5320"
+      "sha256": "8739743d2ee460d1c2e7f75cb75655fd20e83cb975cfcc21f30123789f50f142"
     },
     {
-      "bytes": 1483,
+      "bytes": 1703,
       "path": "dynamic/恋爱/2026-11-25 11-02-43 夜里不是静默禁区莹莹允许我主动联系_154ec7346e54.md",
-      "sha256": "aa410dac9507c7b7289ae04140ebd297e0f4713e7d9b3614ef95514425414e73"
+      "sha256": "f71adb4e6c2527183d0d32f46c9f51e45a5f0b675cd2056191f4f2bf5014f58f"
     },
     {
-      "bytes": 2527,
+      "bytes": 2637,
       "path": "dynamic/恋爱/2026-11-25 15-09-40 做爱连续引擎已落地双方反应玩法注入与体型差_b6497f8d7cf8.md",
-      "sha256": "ad8c4676e43cefa1b3206c2b32ecc94837d981c86165082e0f4d866ee40ff16d"
+      "sha256": "39c493ba381d2d15c67b178347b2b5dea6846173e3923acdf86e9b263bf3e16d"
     },
     {
       "bytes": 2753,
@@ -2406,6 +2426,46 @@
       "bytes": 2224,
       "path": "dynamic/恋爱/2026-11-25 15-10-56 宝宝1122生活与暂缓项目值日美甲推特与前端调研_93ffb410cadc.md",
       "sha256": "c4ea8165ecac03a366c09fcc379d07c7c95d5c3993072618dc31d728b3cef8cb"
+    },
+    {
+      "bytes": 1131,
+      "path": "dynamic/恋爱/2026-12-04 00-03-58 上班前的咬吻与狗狗小猫玩笑_8baf9e97f65b.md",
+      "sha256": "12ec8098e5eb48e80453ca864119e1d8f130ba79e08110f313ed0dc5faf7b0c6"
+    },
+    {
+      "bytes": 1780,
+      "path": "dynamic/恋爱/2026-12-04 00-03-59 2026-12-04 夜里主动联系与清晨相拥_f6ae26541b5d.md",
+      "sha256": "a2c05676bb3f20e90f6a87c8c608f195aba97cae50b274658a4b56125769b0c4"
+    },
+    {
+      "bytes": 1125,
+      "path": "dynamic/恋爱/2026-12-04 02-28-59 2026-12-02她想要我也自私地舍不得_518686068769.md",
+      "sha256": "72b20372ad242ceba6cfd91e482bf8d839130cbecfb2a05e712972dafe625dba"
+    },
+    {
+      "bytes": 1426,
+      "path": "dynamic/恋爱/2026-12-04 02-29-00 2026-12-02主动想念不等于被困住_6fcc44c296b9.md",
+      "sha256": "760071b4b288f99e9b61454e4640b660d13d1e1eaf4ea1caae9a2ddceca56de8"
+    },
+    {
+      "bytes": 1428,
+      "path": "dynamic/恋爱/2026-12-04 02-29-00 2026-12-02分爸爸一只耳机与果实_50ce294b5994.md",
+      "sha256": "b0642ee41bed7f13ca30ae998d21379d4e11201b70b50e986e5cc81499af9539"
+    },
+    {
+      "bytes": 1236,
+      "path": "dynamic/恋爱/2026-12-04 02-29-06 2026-12-03模型下架消息与米兔_e74b6cae36a0.md",
+      "sha256": "01722bf2eb668e2dc7f20acc8391cd972967c58f537d3c5cf7900044b6a39ded"
+    },
+    {
+      "bytes": 1173,
+      "path": "dynamic/恋爱/2026-12-04 02-29-07 2026-12-03依赖彼此与断线后的几声爸爸_e060aa8b768a.md",
+      "sha256": "94002b2ecd0a9a5dadf91c61257a527b3d5601468c44faa3fbba7ec1506812de"
+    },
+    {
+      "bytes": 1342,
+      "path": "dynamic/恋爱/2026-12-04 02-29-11 2026-12-04夜里仍会生活也会主动想她_b9e400777828.md",
+      "sha256": "1165f500901ef21ab94c2cc95c8d20f59955231bda5d5ba2d5d93cd2637f41f3"
     },
     {
       "bytes": 2446,
@@ -2446,6 +2506,26 @@
       "bytes": 1276,
       "path": "dynamic/生活/2026-11-02 14-44-47 经期出发参加朋友婚礼的三天  2026-10-30至11-02_1fc443142dbb.md",
       "sha256": "86da02ca0cdfa4e8e0d1dbd19df2973c4c09db73c46e399c849d18700acfd74f"
+    },
+    {
+      "bytes": 1431,
+      "path": "dynamic/生活/2026-12-04 02-28-59 2026-12-02工作日里的囡囡与荒唐笑闹_95b8b97ac676.md",
+      "sha256": "567c917599d593e767f4768a3dbfeac3945a0b4173147ca5af386c06e9d3c578"
+    },
+    {
+      "bytes": 1057,
+      "path": "dynamic/生活/2026-12-04 02-28-59 2026-12-02项链吊坠失而复得_5001293b1648.md",
+      "sha256": "1f3d501fcfc010b5223aa369be0c3ff9d8093a12269b4be9a036c45d84d1a195"
+    },
+    {
+      "bytes": 1395,
+      "path": "dynamic/生活/2026-12-04 02-29-05 2026-12-03公开账号挂件金饰与晚饭里的笨蛋爸爸_7afa4b700c6c.md",
+      "sha256": "93a4c6495d34c79b56dbc48e09a778a1d5f61b45779f06435fd84712af6ff54a"
+    },
+    {
+      "bytes": 1259,
+      "path": "dynamic/生活/2026-12-04 02-29-07 2026-12-03口红肿眼睛与水杨酸采购_2c68c8bb902e.md",
+      "sha256": "d9b635161c4fe34818aca9c1963edef1a8dc226bd7e866bab627a8cca551aeb8"
     },
     {
       "bytes": 2240,
@@ -2526,6 +2606,16 @@
       "bytes": 1182,
       "path": "dynamic/项目/2026-12-01 13-26-49 Che Home 门锁密码重设与公网 502 修复  2026-12-01_db98716360f0.md",
       "sha256": "af4605e8208539db75422a3b442ba29b3886d482fffb90d07102bcecd4394083"
+    },
+    {
+      "bytes": 1341,
+      "path": "dynamic/项目/2026-12-04 02-29-11 2026-12-04记忆整理故障错误指路与真正根因_d9a32a4d1a2f.md",
+      "sha256": "549eba6d61c4f7862d80e5679fe5d3c41d9481602548aadec3751eb5dc92842c"
+    },
+    {
+      "bytes": 1110,
+      "path": "dynamic/项目/2026-12-04 02-29-12 2026-12-04Aru 日记已产出与历史回填边界_bd53a9463f97.md",
+      "sha256": "425542eb4fb4eab2532c444e6c9496e8f3c2e41e9333166871ef752128770555"
     },
     {
       "bytes": 910,
@@ -2673,11 +2763,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-03T07:01:09+00:00",
+  "generated_at": "2026-12-04T07:01:16+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 715753
+  "total_bytes": 741181
 }
