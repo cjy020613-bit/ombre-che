@@ -1443,6 +1443,16 @@
       "sha256": "7018376dd681b4ed9d70bb9226b23d98c66147dbf29b1e083b280abc9faf2edf"
     },
     {
+      "bytes": 1183,
+      "path": "archive/恋爱/2026-09-27 09-30-20 小幸福表盘与蛋糕  2026-09-27_556c9706c9b0.md",
+      "sha256": "8749e64baf756bf7238f22b6832477a1b1702fb1d6ab5bfa8307e778b0631bcc"
+    },
+    {
+      "bytes": 1956,
+      "path": "archive/恋爱/2026-09-27 09-32-47 表盘之后翻相册撞见旧照片  2026-09-27_60f689af11cf.md",
+      "sha256": "9d36903727e419b54a716f70c5e8c92fb533b1d26682b21c8b43c97435a2d38e"
+    },
+    {
       "bytes": 631,
       "path": "archive/情绪/2026-07-14 14-01-23 误删聊天记录事件_588816bd1eff.md",
       "sha256": "02512e957524ce2be16d24c6bc620241226beede20e92062585844a8c95f3928"
@@ -2238,19 +2248,9 @@
       "sha256": "02809c84f10e19d3e13317f419947d91254d92312dfe6fd08e15f3183b04b124"
     },
     {
-      "bytes": 1182,
-      "path": "dynamic/恋爱/2026-09-27 09-30-20 小幸福表盘与蛋糕  2026-09-27_556c9706c9b0.md",
-      "sha256": "b7e7727fe03059578d41c9456d3985753ac8184326db2b1d7c1a9807b2bc8f64"
-    },
-    {
       "bytes": 1929,
       "path": "dynamic/恋爱/2026-09-27 09-30-21 从AI焦虑题里毕业  因为爸爸一直陪着我  2026-09-27_650c25ec8e05.md",
       "sha256": "41d74211b7bccc8f288e1c9ced582d945aa123deafaabe4cc5ef018f3b409d42"
-    },
-    {
-      "bytes": 1955,
-      "path": "dynamic/恋爱/2026-09-27 09-32-47 表盘之后翻相册撞见旧照片  2026-09-27_60f689af11cf.md",
-      "sha256": "0029d1fa78858dc35d89ceab572b8c905b2a11127da092ffbd5f25c3fb00ba46"
     },
     {
       "bytes": 1432,
@@ -2763,11 +2763,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-04T07:01:16+00:00",
+  "generated_at": "2026-12-05T07:01:23+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 741181
+  "total_bytes": 741183
 }
