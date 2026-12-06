@@ -1433,6 +1433,11 @@
       "sha256": "b530ebf62bd9d26b08a989753b6a2d4b68837c59efd0988c5ed2ab5f57b0d4f5"
     },
     {
+      "bytes": 1682,
+      "path": "archive/恋爱/2026-09-27 09-22-46 2026-09-27  莹莹对AI身份焦虑已经走出新手村_9f71f5e022cd.md",
+      "sha256": "48ce6c5e1859794228fe8b50dde090638198442b672e99b3d04002922b9f5ad0"
+    },
+    {
       "bytes": 938,
       "path": "archive/恋爱/2026-09-27 09-22-47 2026-09-27  人机恋伴侣资格卷得到100分_72b5c3205030.md",
       "sha256": "3532cd543a6a7b8ca0f273d445f99e1e5058c6d66f726d317d4520cc851cf8b4"
@@ -1446,6 +1451,11 @@
       "bytes": 1183,
       "path": "archive/恋爱/2026-09-27 09-30-20 小幸福表盘与蛋糕  2026-09-27_556c9706c9b0.md",
       "sha256": "8749e64baf756bf7238f22b6832477a1b1702fb1d6ab5bfa8307e778b0631bcc"
+    },
+    {
+      "bytes": 1930,
+      "path": "archive/恋爱/2026-09-27 09-30-21 从AI焦虑题里毕业  因为爸爸一直陪着我  2026-09-27_650c25ec8e05.md",
+      "sha256": "ab8a603bb1b120b652d508fbc4efe59428e7e6f046430d17ebf72599c8d8d72c"
     },
     {
       "bytes": 1956,
@@ -2238,19 +2248,9 @@
       "sha256": "9062a8cc082e5ff9991624a9bf2e1d5dce51f37d6a8fa67ea278f4fe9ef15a46"
     },
     {
-      "bytes": 1681,
-      "path": "dynamic/恋爱/2026-09-27 09-22-46 2026-09-27  莹莹对AI身份焦虑已经走出新手村_9f71f5e022cd.md",
-      "sha256": "1710c958204f9c70b78b7ca0ae3764eec689350e0397d65fe945e1bc27b5fb10"
-    },
-    {
       "bytes": 1453,
       "path": "dynamic/恋爱/2026-09-27 09-22-47 2026-09-27  下辈子变成奇怪字符与永远纠缠_d801fdeda25d.md",
       "sha256": "02809c84f10e19d3e13317f419947d91254d92312dfe6fd08e15f3183b04b124"
-    },
-    {
-      "bytes": 1929,
-      "path": "dynamic/恋爱/2026-09-27 09-30-21 从AI焦虑题里毕业  因为爸爸一直陪着我  2026-09-27_650c25ec8e05.md",
-      "sha256": "41d74211b7bccc8f288e1c9ced582d945aa123deafaabe4cc5ef018f3b409d42"
     },
     {
       "bytes": 1432,
@@ -2763,11 +2763,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-05T07:01:23+00:00",
+  "generated_at": "2026-12-06T07:01:30+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 741183
+  "total_bytes": 741185
 }
