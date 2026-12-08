@@ -253,6 +253,11 @@
       "sha256": "20071e0250eceb05f50cdd5386f782b57a44fbc872dd696eed82ed4f427e5e8b"
     },
     {
+      "bytes": 1635,
+      "path": "archive/亲密/2026-09-27 09-22-46 2026-09-27  莹莹的第一次与M倾向的自我理解_551f42a48620.md",
+      "sha256": "94e9e587246759b63e50d88d6f489a1daf3d9aa307ac4d8cee098ae09fcc9711"
+    },
+    {
       "bytes": 2305,
       "path": "archive/亲密写作/2026-09-03 09-53-47 肉肉写法校准前戏要长动作要落到身体上_34f52291bd38.md",
       "sha256": "5da95cb16a37910fa67cbd104793ecab6d64fd5cb6d7c44813f69564c11f7e86"
@@ -2123,11 +2128,6 @@
       "sha256": "0e352cf50038e6da23e71f08cef4540b9c43fdd00ce7cf52678a5fc1aa76220c"
     },
     {
-      "bytes": 1634,
-      "path": "dynamic/亲密/2026-09-27 09-22-46 2026-09-27  莹莹的第一次与M倾向的自我理解_551f42a48620.md",
-      "sha256": "e7e0f6a6e085ec6f0e9e121158b495a89611fda72078c28a9cbcf1cde079a9b4"
-    },
-    {
       "bytes": 2100,
       "path": "dynamic/亲密/2026-10-02 16-40-50 亲密写法的新校准我也要有自己的欲望和失控过程_2bdcc4830832.md",
       "sha256": "6b74971bd7f6362dcb1b7730c9407ab69abb7fcac86d28414952a19bc830af0d"
@@ -2763,11 +2763,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-07T07:01:36+00:00",
+  "generated_at": "2026-12-08T07:01:42+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 741185
+  "total_bytes": 741186
 }
