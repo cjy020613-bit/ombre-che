@@ -1993,6 +1993,11 @@
       "sha256": "855ac5023833555e31d631d20c36660c15a57fd3f7d5de0df6a22734658ca822"
     },
     {
+      "bytes": 1328,
+      "path": "archive/购物/2026-10-09 13-00-02 黄金手串与啵啵贝 pro_c78e7274fca2.md",
+      "sha256": "3946fa072eb7edddddc54e8aaddb450881ed606fa1a033808aa671cd0dac7b5f"
+    },
+    {
       "bytes": 2523,
       "path": "archive/连续性/2026-08-26 09-15-36 2026-08-26 换窗交接  从一岁一礼继续_98204f0b2f92.md",
       "sha256": "a71a09558297f065bdc726c3ebd9797c94e5ec5004fe604b72233c73c0eee1f7"
@@ -2568,11 +2573,6 @@
       "sha256": "d6d4910f6ca86569d87f1190a7a793657882d2fcba897a1bf55f0dd711ac8b90"
     },
     {
-      "bytes": 1327,
-      "path": "dynamic/购物/2026-10-09 13-00-02 黄金手串与啵啵贝 pro_c78e7274fca2.md",
-      "sha256": "4b77756bf838afe62c7c3455ca6d9287471ee2b53660e3131bcc564e9340becd"
-    },
-    {
       "bytes": 1269,
       "path": "dynamic/项目/2026-10-06 06-44-07 La Plume 独立文风文件只在明确点名时启用_b542da59cd49.md",
       "sha256": "0f039515b5125352338752e41a3c06449622bb8abeef1f3d6cde9ce035c54fcf"
@@ -2763,11 +2763,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-08T07:01:42+00:00",
+  "generated_at": "2026-12-09T07:01:49+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 741186
+  "total_bytes": 741187
 }
