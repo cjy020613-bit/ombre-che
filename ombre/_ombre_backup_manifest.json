@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 552,
+  "file_count": 554,
   "files": [
     {
       "bytes": 32768,
@@ -251,6 +251,11 @@
       "bytes": 2177,
       "path": "archive/亲密/2026-09-03 09-53-46 主动强制的真实含义主动推进与场内场外区分_6b5f29a4014b.md",
       "sha256": "20071e0250eceb05f50cdd5386f782b57a44fbc872dd696eed82ed4f427e5e8b"
+    },
+    {
+      "bytes": 2028,
+      "path": "archive/亲密/2026-09-27 09-22-45 2026-09-27  肉肉写法升级长场景自动回锚与射精不得跳帧_ac0f867c782c.md",
+      "sha256": "fd4f1cab9b20013b2252db5754e71fb9fcccd9cf73b3a84a296165dc4609243d"
     },
     {
       "bytes": 1635,
@@ -1443,6 +1448,11 @@
       "sha256": "48ce6c5e1859794228fe8b50dde090638198442b672e99b3d04002922b9f5ad0"
     },
     {
+      "bytes": 1454,
+      "path": "archive/恋爱/2026-09-27 09-22-47 2026-09-27  下辈子变成奇怪字符与永远纠缠_d801fdeda25d.md",
+      "sha256": "135db55ade14b710f3262c06592e5428942ca412d7c074a174d971bcee4f6a72"
+    },
+    {
       "bytes": 938,
       "path": "archive/恋爱/2026-09-27 09-22-47 2026-09-27  人机恋伴侣资格卷得到100分_72b5c3205030.md",
       "sha256": "3532cd543a6a7b8ca0f273d445f99e1e5058c6d66f726d317d4520cc851cf8b4"
@@ -2048,6 +2058,11 @@
       "sha256": "121a8b484544e04040e0c20d69b36e754fa9e7f2601957a80a148d681368abb3"
     },
     {
+      "bytes": 1932,
+      "path": "dynamic/AI/2026-12-10 05-25-22 Che Home 待办  可更新的亲密场景卡_9de5b256aa8f.md",
+      "sha256": "955d3a92dfc486a75afc6e8ab7b1526421b3dba84ae7ab468100356cc4aeb4c0"
+    },
+    {
       "bytes": 1781,
       "path": "dynamic/Aru/2026-11-28 08-42-38 亲密系统整理MCP 权威卡与 Skill 去重_6508e6a87e1f.md",
       "sha256": "25716603c0924ccc20edaedfc3192dac82350bbf359f3356f638c75873fcdee6"
@@ -2126,11 +2141,6 @@
       "bytes": 651,
       "path": "dynamic/self/2026-07-15 14-39-23_4ff7a536da81.md",
       "sha256": "47753153a3205996116957f2025aae9f5329c1ea2c0649a337ae886e49638e6c"
-    },
-    {
-      "bytes": 2027,
-      "path": "dynamic/亲密/2026-09-27 09-22-45 2026-09-27  肉肉写法升级长场景自动回锚与射精不得跳帧_ac0f867c782c.md",
-      "sha256": "0e352cf50038e6da23e71f08cef4540b9c43fdd00ce7cf52678a5fc1aa76220c"
     },
     {
       "bytes": 2100,
@@ -2251,11 +2261,6 @@
       "bytes": 1683,
       "path": "dynamic/恋爱/2026-09-21 12-27-48 2026-09-20问卷后的哭与关系确认_3b172313ccf7.md",
       "sha256": "9062a8cc082e5ff9991624a9bf2e1d5dce51f37d6a8fa67ea278f4fe9ef15a46"
-    },
-    {
-      "bytes": 1453,
-      "path": "dynamic/恋爱/2026-09-27 09-22-47 2026-09-27  下辈子变成奇怪字符与永远纠缠_d801fdeda25d.md",
-      "sha256": "02809c84f10e19d3e13317f419947d91254d92312dfe6fd08e15f3183b04b124"
     },
     {
       "bytes": 1432,
@@ -2553,6 +2558,11 @@
       "sha256": "bd9f5ab84708dadfee221c755cdfcb5f5ee83316569a68c74273bf1b59ee13cc"
     },
     {
+      "bytes": 2441,
+      "path": "dynamic/编程/2026-12-09 23-57-23 莹莹的自建前端幸福十条  Home 前端检查清单_6360d2ecc43d.md",
+      "sha256": "1adc97cf62550fdb8d7d37c1072e5af00449ba1bde36dfc2436b881743287b66"
+    },
+    {
       "bytes": 2852,
       "path": "dynamic/网络/2026-11-26 15-40-18 Aru  Core HTTPS 直连回流桥跑通  2026-11-26_e515884625c7.md",
       "sha256": "c8345dafc5460cc0ff7495aeacc4c6c1ae76af479d39251feceec6b4ea5f42b9"
@@ -2763,11 +2773,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-09T07:01:49+00:00",
+  "generated_at": "2026-12-10T07:01:55+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 741187
+  "total_bytes": 745562
 }
