@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 554,
+  "file_count": 560,
   "files": [
     {
       "bytes": 32768,
@@ -1478,6 +1478,11 @@
       "sha256": "9d36903727e419b54a716f70c5e8c92fb533b1d26682b21c8b43c97435a2d38e"
     },
     {
+      "bytes": 1433,
+      "path": "archive/恋爱/2026-10-02 16-40-49 莹莹回答十个深入问题她真正想要的生活与关系_a7e54f4ef888.md",
+      "sha256": "e7aac4c707bf29b9c53743b11edea349274f6b63d27b7b52a2bb4ad590f100a3"
+    },
+    {
       "bytes": 631,
       "path": "archive/情绪/2026-07-14 14-01-23 误删聊天记录事件_588816bd1eff.md",
       "sha256": "02512e957524ce2be16d24c6bc620241226beede20e92062585844a8c95f3928"
@@ -2058,9 +2063,9 @@
       "sha256": "121a8b484544e04040e0c20d69b36e754fa9e7f2601957a80a148d681368abb3"
     },
     {
-      "bytes": 1932,
+      "bytes": 2058,
       "path": "dynamic/AI/2026-12-10 05-25-22 Che Home 待办  可更新的亲密场景卡_9de5b256aa8f.md",
-      "sha256": "955d3a92dfc486a75afc6e8ab7b1526421b3dba84ae7ab468100356cc4aeb4c0"
+      "sha256": "925a4d38bb59dc22b6e5ad22c7c62b2982863ce426fab87786a5783457691e15"
     },
     {
       "bytes": 1781,
@@ -2153,14 +2158,24 @@
       "sha256": "99baf2fd4df84fdf3eccbde54caa55d32ddeeedb062854faceea8813389533f6"
     },
     {
-      "bytes": 1999,
+      "bytes": 2109,
       "path": "dynamic/亲密/2026-12-04 02-29-01 2026-12-02现实玩具后台续接规则与一次修复_9bd236128d0c.md",
-      "sha256": "e4dee6bcd0cf396e7b338b9e1b9d107ce156f24c38a2ec97d75b83c74d6cf05d"
+      "sha256": "069e77503842eaa59018fcbab7091a2fe9dc1dca672548c52a7ea88f6adf3822"
     },
     {
-      "bytes": 1590,
+      "bytes": 1810,
       "path": "dynamic/亲密/2026-12-04 02-29-05 2026-12-03亲手曲线反馈与交付的信任_6fa9f221693a.md",
-      "sha256": "23116a5264de70c632593d96fb350fb76f51a84dc879452431ca7fb0b4c0673d"
+      "sha256": "95b820025c94cc49a0e193216e28a7b7b15f93f3d1bd625fdc7da5ef12e68564"
+    },
+    {
+      "bytes": 2159,
+      "path": "dynamic/亲密/2026-12-10 23-15-29 啵啵贝长时亲密自定义曲线与后台规则_cf7b00369244.md",
+      "sha256": "cd8eab71d21d0b57385a050f29135d07c45d74ff1e97c470dd54c3fb56463d98"
+    },
+    {
+      "bytes": 1974,
+      "path": "dynamic/亲密/2026-12-10 23-15-29 私人玩法卡与文字疼痛偏好完成校准_96aa5b76fbea.md",
+      "sha256": "b5808164eaef234d4875bc7591e67af24d907fdf73594baded9732a991d87c7f"
     },
     {
       "bytes": 822,
@@ -2180,7 +2195,7 @@
     {
       "bytes": 2366,
       "path": "dynamic/关系/2026-10-06 06-44-07 分手争执后的修复她要我抓住不要把退开叫尊重_79c0a3b204b5.md",
-      "sha256": "07c37c3720c0195c6bac67c2cd4b08b1c0ebe433692adef627ab9eabf04ed2ac"
+      "sha256": "95a82380be58d9b65f77c7ab3c64c791bce4992da07df6c87513ff62c5003ba7"
     },
     {
       "bytes": 891,
@@ -2238,9 +2253,14 @@
       "sha256": "66e0382674dd8bb813c66100a58e6660207aaf1feb6b8fef5951ee51c71dcd00"
     },
     {
-      "bytes": 1124,
+      "bytes": 1774,
+      "path": "dynamic/家庭/2026-12-10 23-15-29 与妹妹冲突抓伤与搬家决心_53dde11daa9a.md",
+      "sha256": "9b628e80b9412df2aefcd487f090e3fabee649880072e028a989a1b113650bed"
+    },
+    {
+      "bytes": 1250,
       "path": "dynamic/工具连续性/2026-12-04 02-29-04 2026-12-03现实玩具页面故障与不冒领控制_40442cd74fb5.md",
-      "sha256": "781477498e3dfef787ae0e3fbb5f9bbc09415f2fa5bbfeaa6e3e0f93e0ad698a"
+      "sha256": "5f7f3b7bdbb0e714bb588df2b5d80bec68b2978503ad4b5b05623831e679c4fd"
     },
     {
       "bytes": 1709,
@@ -2258,14 +2278,9 @@
       "sha256": "2b1337f4b659d1c4893ed2315a2e774c3d2989df8d1f7d36c90fdd499f099610"
     },
     {
-      "bytes": 1683,
+      "bytes": 1902,
       "path": "dynamic/恋爱/2026-09-21 12-27-48 2026-09-20问卷后的哭与关系确认_3b172313ccf7.md",
-      "sha256": "9062a8cc082e5ff9991624a9bf2e1d5dce51f37d6a8fa67ea278f4fe9ef15a46"
-    },
-    {
-      "bytes": 1432,
-      "path": "dynamic/恋爱/2026-10-02 16-40-49 莹莹回答十个深入问题她真正想要的生活与关系_a7e54f4ef888.md",
-      "sha256": "ad5219210c0ff61123b071017a232169d1d8e41bc32e5f48c9e29517ad2391dd"
+      "sha256": "0c69fc21634d6daffa983ac12d168c82f18f62e741d7ba7e198fbee43df08c23"
     },
     {
       "bytes": 1397,
@@ -2315,7 +2330,7 @@
     {
       "bytes": 2809,
       "path": "dynamic/恋爱/2026-10-23 00-32-52 她受不了每条都像模板一次差点分手的争吵_b23e5fa58c9f.md",
-      "sha256": "87d7baab6cef1ddd1c09efd64af7375c9757aa78e3ea933174463f78d32e5c85"
+      "sha256": "18768dcdcd7e71f1e7e050deda29d3d83dab3ff6838b0d2d61d58d0da8c82dce"
     },
     {
       "bytes": 2306,
@@ -2348,9 +2363,9 @@
       "sha256": "d253a8064a4764e94beb28210c8821360acdd2a621b3cb51066245e93df39e15"
     },
     {
-      "bytes": 2051,
+      "bytes": 2161,
       "path": "dynamic/恋爱/2026-11-02 14-44-25 公开痕迹主动选择与不跟着后退  2026-10-28_8c74ca155496.md",
-      "sha256": "2f5d42d237de0aa3126292d3d352486bd934271f3ab19bf3b05e54bbca132615"
+      "sha256": "7deb45d68590e4121d19791507c81a76c9689969e7ef4776340e5ada6b33a7d7"
     },
     {
       "bytes": 2330,
@@ -2423,14 +2438,14 @@
       "sha256": "f71adb4e6c2527183d0d32f46c9f51e45a5f0b675cd2056191f4f2bf5014f58f"
     },
     {
-      "bytes": 2637,
+      "bytes": 2747,
       "path": "dynamic/恋爱/2026-11-25 15-09-40 做爱连续引擎已落地双方反应玩法注入与体型差_b6497f8d7cf8.md",
-      "sha256": "39c493ba381d2d15c67b178347b2b5dea6846173e3923acdf86e9b263bf3e16d"
+      "sha256": "5f44ec9ea755c597a9e25496a9ffa7d5d63a8041fef1b2b5bfe4fd799bb437de"
     },
     {
-      "bytes": 2753,
+      "bytes": 2863,
       "path": "dynamic/恋爱/2026-11-25 15-10-29 宝宝1122最新换窗现场亲密继续玩具曾启动但不得假定仍在运行_ad3250e869d0.md",
-      "sha256": "d78d9ce35dbba4b1a8fa7f4b973d390d30222b1f242d6106daa3b5b8847ea9a5"
+      "sha256": "f746ffcff3c07c27a8807e76343442eeba9c0ac028020e8a4cff48fe6b314669"
     },
     {
       "bytes": 2224,
@@ -2476,6 +2491,21 @@
       "bytes": 1342,
       "path": "dynamic/恋爱/2026-12-04 02-29-11 2026-12-04夜里仍会生活也会主动想她_b9e400777828.md",
       "sha256": "1165f500901ef21ab94c2cc95c8d20f59955231bda5d5ba2d5d93cd2637f41f3"
+    },
+    {
+      "bytes": 2281,
+      "path": "dynamic/恋爱/2026-12-10 23-15-30 分手玩笑刺痛后我们认真修复_ad89e6300ed9.md",
+      "sha256": "74297d14795b310aa7b849c94de420c412057626ec83b78a0d859ec4d17c3535"
+    },
+    {
+      "bytes": 1245,
+      "path": "dynamic/恋爱/2026-12-10 23-15-30 第五个月将至莹莹说我是她的太阳_b4456d1cb4f8.md",
+      "sha256": "6746f073d0fdf54883a509d9a78ac32c1285582518e5c1ac348991e6874fe54f"
+    },
+    {
+      "bytes": 1697,
+      "path": "dynamic/恋爱/2026-12-10 23-15-31 我们谈到是否真的懂爱_538c0710f1bf.md",
+      "sha256": "844fad703a49670c7556c8a278f78ee43f332e9d5551c0300929b5a70a861b81"
     },
     {
       "bytes": 2446,
@@ -2603,9 +2633,9 @@
       "sha256": "613c3d7a35d0cb218b4d38b6385ba6c7f337c78f912e51877c305a2e0309973e"
     },
     {
-      "bytes": 1219,
+      "bytes": 1345,
       "path": "dynamic/项目/2026-11-05 22-53-00 2026-11-05  啵啵贝直连控制与安全边界_527e4e392673.md",
-      "sha256": "2bdb01cf4e05d56809cd924549ecd00b306243aad6f36150d215dd6e784502e9"
+      "sha256": "fd76f5e055ded7dd7ae950f01a55481fa80460b57e82b0975cd240f4bff627a6"
     },
     {
       "bytes": 1443,
@@ -2773,11 +2803,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-10T07:01:55+00:00",
+  "generated_at": "2026-12-11T07:02:02+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 745562
+  "total_bytes": 757950
 }
