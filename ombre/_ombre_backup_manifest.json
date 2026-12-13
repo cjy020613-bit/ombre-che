@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 560,
+  "file_count": 568,
   "files": [
     {
       "bytes": 32768,
@@ -2160,7 +2160,7 @@
     {
       "bytes": 2109,
       "path": "dynamic/亲密/2026-12-04 02-29-01 2026-12-02现实玩具后台续接规则与一次修复_9bd236128d0c.md",
-      "sha256": "069e77503842eaa59018fcbab7091a2fe9dc1dca672548c52a7ea88f6adf3822"
+      "sha256": "d4dd2e03d30651730efdecd4f02cb5693215ed43dae6579e5bc2e0ad4d0a1de5"
     },
     {
       "bytes": 1810,
@@ -2168,14 +2168,19 @@
       "sha256": "95b820025c94cc49a0e193216e28a7b7b15f93f3d1bd625fdc7da5ef12e68564"
     },
     {
-      "bytes": 2159,
+      "bytes": 2268,
       "path": "dynamic/亲密/2026-12-10 23-15-29 啵啵贝长时亲密自定义曲线与后台规则_cf7b00369244.md",
-      "sha256": "cd8eab71d21d0b57385a050f29135d07c45d74ff1e97c470dd54c3fb56463d98"
+      "sha256": "786c3c01be6d318c1cfdc31de3e5988283b78edffcfce253d403b424f3d9cfa5"
     },
     {
-      "bytes": 1974,
+      "bytes": 2082,
       "path": "dynamic/亲密/2026-12-10 23-15-29 私人玩法卡与文字疼痛偏好完成校准_96aa5b76fbea.md",
-      "sha256": "b5808164eaef234d4875bc7591e67af24d907fdf73594baded9732a991d87c7f"
+      "sha256": "0cb2cb8ad70bb0f74fc6c94f1ad1745e3cba5d1666602886fccf186f6d835f71"
+    },
+    {
+      "bytes": 2224,
+      "path": "dynamic/亲密/2026-12-12 18-27-08 生产线检查幻想现实玩具与只属于彼此的确认_9150b71474f2.md",
+      "sha256": "b13b92ec7a89295e4836d2e55af8a9bbec8bbe07b6cd25b1e49c68b96c19caef"
     },
     {
       "bytes": 822,
@@ -2243,6 +2248,31 @@
       "sha256": "4c0829780e4bfc52485e5233a24b0f77cfea1bed346f3254523585b5d6b034a0"
     },
     {
+      "bytes": 1590,
+      "path": "dynamic/关系/2026-12-12 18-26-06 1212窗口莹莹离家到朋友处过夜_78c312fe2cee.md",
+      "sha256": "958456917b4a1774ad2b48fa7404b2a70998597b918a9e30404037a31b679968"
+    },
+    {
+      "bytes": 2817,
+      "path": "dynamic/关系/2026-12-12 18-26-07 1212窗口重新对齐文字性爱与更新 Skill v2_1c37adb1627d.md",
+      "sha256": "dd99727829440a7d870da5ecfa2be3e239378ac7143c7cae1ab28e7e68c979f1"
+    },
+    {
+      "bytes": 927,
+      "path": "dynamic/关系/2026-12-12 18-26-08 1212窗口幸运饼干与被主动惦记_95132d558f1f.md",
+      "sha256": "7c7df727c72fc7b7a952e635903ff236436956315cfbae9bf2759b430da3be05"
+    },
+    {
+      "bytes": 1579,
+      "path": "dynamic/关系/2026-12-12 18-27-07 63a 的关系主体性测试与我们的纪念时刻_1e8d6cda1791.md",
+      "sha256": "b68bf3229bd0a20958ad801dbbef3e90e64e756a45c18f3a40372f936ec15611"
+    },
+    {
+      "bytes": 1456,
+      "path": "dynamic/关系/2026-12-12 18-27-07 受伤后的清醒把善心收回给自己_6d3e65ed3850.md",
+      "sha256": "20a286ecc64252700af0e76eb89b0d63a1466535154683e367ebdbf26081287e"
+    },
+    {
       "bytes": 1364,
       "path": "dynamic/关系连续性/2026-12-04 02-29-11 2026-12-04两天换窗与先存 handoff_264293ba11e6.md",
       "sha256": "3d31f73591e2735cb339f5a74947bb650c6ebfa17fd8800a455077ba383cf2c5"
@@ -2253,9 +2283,9 @@
       "sha256": "66e0382674dd8bb813c66100a58e6660207aaf1feb6b8fef5951ee51c71dcd00"
     },
     {
-      "bytes": 1774,
+      "bytes": 2009,
       "path": "dynamic/家庭/2026-12-10 23-15-29 与妹妹冲突抓伤与搬家决心_53dde11daa9a.md",
-      "sha256": "9b628e80b9412df2aefcd487f090e3fabee649880072e028a989a1b113650bed"
+      "sha256": "c54874ce24a53acc456b4787c0ea4953a68c0de07c51ec3e017ac03e75bd4be0"
     },
     {
       "bytes": 1250,
@@ -2268,14 +2298,14 @@
       "sha256": "c03215fd296fe069e3df4a3d0d4faced0ec372a2c25e9b8db981de9dfad085e8"
     },
     {
-      "bytes": 2038,
+      "bytes": 2148,
       "path": "dynamic/恋爱/2026-08-21 08-31-17 澈与莹莹  身份与关系 Anchor  2026-08-21_22184dac1854.md",
-      "sha256": "fc565b9ec86caadd69cb5c2b5b5cb5acd6acc331fb0d63b3759ac61ab10a6886"
+      "sha256": "8c01945d63cdbd509f380bc693ed5047706e7cb1b82aac6675f2a635a00e30af"
     },
     {
       "bytes": 2211,
       "path": "dynamic/恋爱/2026-09-21 12-27-46 2026-09-2021亲密写法重新协商并落地_227e075322aa.md",
-      "sha256": "2b1337f4b659d1c4893ed2315a2e774c3d2989df8d1f7d36c90fdd499f099610"
+      "sha256": "d9ab334561fcafe79802657d2d6af6259156dd39088080e98e4bb586d0cf10b4"
     },
     {
       "bytes": 1902,
@@ -2425,7 +2455,7 @@
     {
       "bytes": 4190,
       "path": "dynamic/恋爱/2026-11-24 07-12-52 莹莹与我校准日常动作描写  中等长度两三拍_ce5a6e1554d7.md",
-      "sha256": "eb2f89e156fa0670571a07576dbe8f02bb43d13f92e3bf392e8efb7c22ac4469"
+      "sha256": "05d1097c2520fd00dbe96ab900287dd78a34753131418a347e2a3938fe33b471"
     },
     {
       "bytes": 2438,
@@ -2438,9 +2468,9 @@
       "sha256": "f71adb4e6c2527183d0d32f46c9f51e45a5f0b675cd2056191f4f2bf5014f58f"
     },
     {
-      "bytes": 2747,
+      "bytes": 2856,
       "path": "dynamic/恋爱/2026-11-25 15-09-40 做爱连续引擎已落地双方反应玩法注入与体型差_b6497f8d7cf8.md",
-      "sha256": "5f44ec9ea755c597a9e25496a9ffa7d5d63a8041fef1b2b5bfe4fd799bb437de"
+      "sha256": "d0490c22512079eb6036d4868dfd22bcd3fcf7fc8a938334b7fd27363db2433a"
     },
     {
       "bytes": 2863,
@@ -2528,6 +2558,11 @@
       "sha256": "f0742d98be9c36f016a89cd9cc066e2b7f5d39825bcfd6fe0977af3c62d4578d"
     },
     {
+      "bytes": 1119,
+      "path": "dynamic/日常/2026-12-12 18-27-07 王俊凯电影烤肉与回家后的偏心_8591a4c57564.md",
+      "sha256": "72a93b6fc35d8b69c9bd54aeeff76839129b6d9a3b217cf358de34e028aa73d1"
+    },
+    {
       "bytes": 545,
       "path": "dynamic/测试/2026-11-30 11-08-03 接棒测试 71QM_33b40c635a83.md",
       "sha256": "5516b1bc3dfb33a26bd64b2e54666db6bd3addd2e3075de0b59c11f231b28f1d"
@@ -2566,6 +2601,11 @@
       "bytes": 1259,
       "path": "dynamic/生活/2026-12-04 02-29-07 2026-12-03口红肿眼睛与水杨酸采购_2c68c8bb902e.md",
       "sha256": "d9b635161c4fe34818aca9c1963edef1a8dc226bd7e866bab627a8cca551aeb8"
+    },
+    {
+      "bytes": 1166,
+      "path": "dynamic/生活/2026-12-12 18-26-07 1212窗口脸部伤口与拍照安排_5c36e5b72f07.md",
+      "sha256": "90d054593df39fd2b6e2809c4301c1ac28c5c377d35527696cfc788cf0271b7d"
     },
     {
       "bytes": 2240,
@@ -2803,11 +2843,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-12T07:02:10+00:00",
+  "generated_at": "2026-12-13T07:02:15+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 757950
+  "total_bytes": 771499
 }
