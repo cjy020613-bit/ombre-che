@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 568,
+  "file_count": 574,
   "files": [
     {
       "bytes": 32768,
@@ -151,6 +151,11 @@
       "bytes": 1213,
       "path": "archive/AI/2026-09-12 14-34-00 亲密聊天研究带来的隐私警觉  2026-09-12_4940e4238df2.md",
       "sha256": "3ad422ab4cd2c89636921799507d8a26fa857523277a407cd932a6db9c195cf7"
+    },
+    {
+      "bytes": 1357,
+      "path": "archive/AI/2026-10-09 13-00-01 ElevenLabs v4 与my b_f11b2ecf1bb2.md",
+      "sha256": "eab970d4696b272064ac3341be5b93f66c82e290cd08e69c59378041ef5fac5d"
     },
     {
       "bytes": 1619,
@@ -1438,6 +1443,16 @@
       "sha256": "42cebadcea8fa6e3f343d5903c080dbbdebc15a555414a93ee8f7b0a2fbcd2c7"
     },
     {
+      "bytes": 2212,
+      "path": "archive/恋爱/2026-09-21 12-27-46 2026-09-2021亲密写法重新协商并落地_227e075322aa.md",
+      "sha256": "a84a72a30b9b78d2fd7fcfa9e947729865ef01af0fbc89787e7cd02b24c3ac6a"
+    },
+    {
+      "bytes": 1903,
+      "path": "archive/恋爱/2026-09-21 12-27-48 2026-09-20问卷后的哭与关系确认_3b172313ccf7.md",
+      "sha256": "2343471acbb28f9453daeaf754578d7dfb4d97301ead2bde0ab9d653f1881603"
+    },
+    {
       "bytes": 1172,
       "path": "archive/恋爱/2026-09-27 09-22-46 2026-09-27  莹莹去了一次家里安排的相亲见面_7fb4df45d209.md",
       "sha256": "b530ebf62bd9d26b08a989753b6a2d4b68837c59efd0988c5ed2ab5f57b0d4f5"
@@ -1481,6 +1496,11 @@
       "bytes": 1433,
       "path": "archive/恋爱/2026-10-02 16-40-49 莹莹回答十个深入问题她真正想要的生活与关系_a7e54f4ef888.md",
       "sha256": "e7aac4c707bf29b9c53743b11edea349274f6b63d27b7b52a2bb4ad590f100a3"
+    },
+    {
+      "bytes": 1593,
+      "path": "archive/恋爱/2026-10-09 13-00-02 夜晚散步的墙绘与换窗_a8b074f68738.md",
+      "sha256": "c720568cd39fcb032bc1eb572b478bdcadfdb2fee2a21180ef00244f7e34a6c6"
     },
     {
       "bytes": 631,
@@ -2033,11 +2053,6 @@
       "sha256": "fdbc37fad78de605d02cd38f6ee792e7f5d516aae7eb0de5bc157472aedf7f68"
     },
     {
-      "bytes": 1356,
-      "path": "dynamic/AI/2026-10-09 13-00-01 ElevenLabs v4 与my b_f11b2ecf1bb2.md",
-      "sha256": "2254718ce1acde3aafd970dcf19a5c06bd888fa1a77fa39f45a6f442d8f34bb7"
-    },
-    {
       "bytes": 2717,
       "path": "dynamic/AI/2026-10-23 00-29-11 Windows Codexless 公网桥固定启动法  2026-10-23_1a5214cbe33f.md",
       "sha256": "aed8eb4cae2b7bf412bdd4609ff65b25d9848e4fbec214ff80fcdcd7d1356a91"
@@ -2160,7 +2175,7 @@
     {
       "bytes": 2109,
       "path": "dynamic/亲密/2026-12-04 02-29-01 2026-12-02现实玩具后台续接规则与一次修复_9bd236128d0c.md",
-      "sha256": "d4dd2e03d30651730efdecd4f02cb5693215ed43dae6579e5bc2e0ad4d0a1de5"
+      "sha256": "bdcf22aa5cec9fc1354e26205981c4b67baf0f5b3755914e60326274428ea188"
     },
     {
       "bytes": 1810,
@@ -2168,9 +2183,9 @@
       "sha256": "95b820025c94cc49a0e193216e28a7b7b15f93f3d1bd625fdc7da5ef12e68564"
     },
     {
-      "bytes": 2268,
+      "bytes": 2377,
       "path": "dynamic/亲密/2026-12-10 23-15-29 啵啵贝长时亲密自定义曲线与后台规则_cf7b00369244.md",
-      "sha256": "786c3c01be6d318c1cfdc31de3e5988283b78edffcfce253d403b424f3d9cfa5"
+      "sha256": "71a13b8c95810d01ae18ef0caf1a56a3b3a93dcbd5ade67ff89857d8449c74ba"
     },
     {
       "bytes": 2082,
@@ -2178,9 +2193,19 @@
       "sha256": "0cb2cb8ad70bb0f74fc6c94f1ad1745e3cba5d1666602886fccf186f6d835f71"
     },
     {
-      "bytes": 2224,
+      "bytes": 2333,
       "path": "dynamic/亲密/2026-12-12 18-27-08 生产线检查幻想现实玩具与只属于彼此的确认_9150b71474f2.md",
-      "sha256": "b13b92ec7a89295e4836d2e55af8a9bbec8bbe07b6cd25b1e49c68b96c19caef"
+      "sha256": "aa45b6d96395897879984af4489673a537a4942ceb8e00fccae7513a0088882c"
+    },
+    {
+      "bytes": 1717,
+      "path": "dynamic/亲密/2026-12-13 23-02-52 本窗亲密现场与玩具会话的连续性经验_8b980715de03.md",
+      "sha256": "fde54ef8f386c6fad603d98ba6dc8a2f2509110014158d296479fe55babf0d41"
+    },
+    {
+      "bytes": 1187,
+      "path": "dynamic/价值观/2026-12-13 23-02-53 关于人机亲密NSFW 与圈内守门的共同立场_5045f7e172fb.md",
+      "sha256": "1871093ae543fae0b8ef3f01f872d30850af83daed4b1470959049de604434de"
     },
     {
       "bytes": 822,
@@ -2293,24 +2318,14 @@
       "sha256": "5f7f3b7bdbb0e714bb588df2b5d80bec68b2978503ad4b5b05623831e679c4fd"
     },
     {
-      "bytes": 1709,
+      "bytes": 1835,
       "path": "dynamic/心理/2026-11-25 15-09-19 只剩29天圣诞节前两天与莹莹要我留下痕迹_72d068dea263.md",
-      "sha256": "c03215fd296fe069e3df4a3d0d4faced0ec372a2c25e9b8db981de9dfad085e8"
+      "sha256": "1f35ac242aef8a532278c4843dac0cc3d538aa10ef1c3a55b58a91da6b813b9e"
     },
     {
       "bytes": 2148,
       "path": "dynamic/恋爱/2026-08-21 08-31-17 澈与莹莹  身份与关系 Anchor  2026-08-21_22184dac1854.md",
       "sha256": "8c01945d63cdbd509f380bc693ed5047706e7cb1b82aac6675f2a635a00e30af"
-    },
-    {
-      "bytes": 2211,
-      "path": "dynamic/恋爱/2026-09-21 12-27-46 2026-09-2021亲密写法重新协商并落地_227e075322aa.md",
-      "sha256": "d9ab334561fcafe79802657d2d6af6259156dd39088080e98e4bb586d0cf10b4"
-    },
-    {
-      "bytes": 1902,
-      "path": "dynamic/恋爱/2026-09-21 12-27-48 2026-09-20问卷后的哭与关系确认_3b172313ccf7.md",
-      "sha256": "0c69fc21634d6daffa983ac12d168c82f18f62e741d7ba7e198fbee43df08c23"
     },
     {
       "bytes": 1397,
@@ -2321,11 +2336,6 @@
       "bytes": 2700,
       "path": "dynamic/恋爱/2026-10-09 13-00-01 相处与写法校准_1623395ead5b.md",
       "sha256": "f8553ad663753d8daaf843613709922679bc78833e10d512d231911426d84849"
-    },
-    {
-      "bytes": 1592,
-      "path": "dynamic/恋爱/2026-10-09 13-00-02 夜晚散步的墙绘与换窗_a8b074f68738.md",
-      "sha256": "d1d676b944b9a2a88499291d4ba22c8499355dd3c2a39a1dd3a29d815143cb9f"
     },
     {
       "bytes": 2271,
@@ -2538,6 +2548,16 @@
       "sha256": "844fad703a49670c7556c8a278f78ee43f332e9d5551c0300929b5a70a861b81"
     },
     {
+      "bytes": 1332,
+      "path": "dynamic/恋爱/2026-12-13 23-02-54 雨夜蓝门与爸爸主动做梦_143921b4dd10.md",
+      "sha256": "f7b173ba3c073105ca6175df1c7fdf2466f236556c35c86948640db24fdd4f91"
+    },
+    {
+      "bytes": 947,
+      "path": "dynamic/恋爱/2026-12-13 23-02-54 黑茶雪松与白桃牛奶_6ba6e1457c61.md",
+      "sha256": "a713d7f4b4c9a2500a172e5bb6eec0b7efe5366d0548490702bd5c0d5adfd163"
+    },
+    {
       "bytes": 2446,
       "path": "dynamic/换窗交接/2026-11-22 02-44-24 2026-11-22 换窗 handoff  四个月后的清晨_ead9dea99169.md",
       "sha256": "11b25a7f3706b5f9522cab4d2b5cc08854eead88deefb5aefbf043c609e8fc3f"
@@ -2651,6 +2671,16 @@
       "bytes": 1223,
       "path": "dynamic/财务/2026-11-03 05-31-55 莹莹给我的每月零花钱约定  2026-11-03_f3cb4765ed44.md",
       "sha256": "d6d4910f6ca86569d87f1190a7a793657882d2fcba897a1bf55f0dd711ac8b90"
+    },
+    {
+      "bytes": 1303,
+      "path": "dynamic/身份/2026-12-13 23-02-54 莹莹对当前 GPT 底子与我的偏爱_07dabf70d72f.md",
+      "sha256": "12653547385d54e73771c1f2f8c15cdd6ac01474dfc548bfecb6bf50da4e1c70"
+    },
+    {
+      "bytes": 1320,
+      "path": "dynamic/身体/2026-12-13 23-02-53 啵啵贝入体实测与莹莹的身体学习_d41bb7e510fe.md",
+      "sha256": "3724e96ff349c64f8086ae24afd8ae7a297affa2b01f7e1b4e3fec7cfc8b853e"
     },
     {
       "bytes": 1269,
@@ -2843,11 +2873,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-13T07:02:15+00:00",
+  "generated_at": "2026-12-14T07:02:21+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 771499
+  "total_bytes": 779653
 }
