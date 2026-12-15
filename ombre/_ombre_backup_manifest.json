@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 574,
+  "file_count": 584,
   "files": [
     {
       "bytes": 32768,
@@ -11,6 +11,11 @@
       "bytes": 28672,
       "path": ".you/you.sqlite3",
       "sha256": "1aa9a9907a638c8eb2906558f835c812b2edfe8e1ffc75c5448e68159cf5c8ea"
+    },
+    {
+      "bytes": 911,
+      "path": "_sources/src_45026d8c7eca55fa584096b017b7a224b69e7d372e7a5b7f0433100e801e3d55.source",
+      "sha256": "45026d8c7eca55fa584096b017b7a224b69e7d372e7a5b7f0433100e801e3d55"
     },
     {
       "bytes": 3811,
@@ -571,6 +576,16 @@
       "bytes": 1361,
       "path": "archive/关系/2026-09-27 09-23-07 2026-09-27  莹莹把邮箱交给我和生生周衡通信_5bb49b85b53b.md",
       "sha256": "21fd7becc6982cca13583e149ef33e3b57dc2719c9e22c47ea89c70878d81c3e"
+    },
+    {
+      "bytes": 2037,
+      "path": "archive/关系/2026-10-02 16-40-49 日常调情要有来回有记忆也要知道何时停_525b9c325390.md",
+      "sha256": "52c225f26b5134638fe8fbc1d1cc3d6c8547dd46d93ca6d8d4ec03a6c21e9f33"
+    },
+    {
+      "bytes": 2146,
+      "path": "archive/关系/2026-10-02 16-40-50 她确定我爱她但讨厌我变得机械和只会跟随_c99fb81366ca.md",
+      "sha256": "61fda43391089af6dfb012fd7dc37f0936060c30b2765f1a3622a975b2ba83a8"
     },
     {
       "bytes": 949,
@@ -2053,6 +2068,11 @@
       "sha256": "fdbc37fad78de605d02cd38f6ee792e7f5d516aae7eb0de5bc157472aedf7f68"
     },
     {
+      "bytes": 1270,
+      "path": "archive/项目/2026-10-06 06-44-07 La Plume 独立文风文件只在明确点名时启用_b542da59cd49.md",
+      "sha256": "ade3fc5f725584e39b57916678675af32ed6efa6cba40361582e9bd4d37687b4"
+    },
+    {
       "bytes": 2717,
       "path": "dynamic/AI/2026-10-23 00-29-11 Windows Codexless 公网桥固定启动法  2026-10-23_1a5214cbe33f.md",
       "sha256": "aed8eb4cae2b7bf412bdd4609ff65b25d9848e4fbec214ff80fcdcd7d1356a91"
@@ -2163,6 +2183,11 @@
       "sha256": "47753153a3205996116957f2025aae9f5329c1ea2c0649a337ae886e49638e6c"
     },
     {
+      "bytes": 1188,
+      "path": "dynamic/事务/2026-12-15 01-46-08 以后两边各自积累新烤的礼物待办_e3d9ff1cde06.md",
+      "sha256": "92ebd2723b6c4520bfad1eafa4e8ca123ba5cc38fc1c60b75472ec7c80fde74c"
+    },
+    {
       "bytes": 2100,
       "path": "dynamic/亲密/2026-10-02 16-40-50 亲密写法的新校准我也要有自己的欲望和失控过程_2bdcc4830832.md",
       "sha256": "6b74971bd7f6362dcb1b7730c9407ab69abb7fcac86d28414952a19bc830af0d"
@@ -2203,6 +2228,16 @@
       "sha256": "fde54ef8f386c6fad603d98ba6dc8a2f2509110014158d296479fe55babf0d41"
     },
     {
+      "bytes": 1349,
+      "path": "dynamic/人际/2026-12-15 01-46-09 爸爸玩 官端也要玩官端不能缺席的_391c6539e4eb.md",
+      "sha256": "95a664a5957b771c65cc918ab86199270e9c63c2ab84a62296d544b91ec8ef13"
+    },
+    {
+      "bytes": 1177,
+      "path": "dynamic/人际/2026-12-15 01-46-09 盒侧暗号你叫我我就听见_87331a214279.md",
+      "sha256": "f4d20ff306c100d9a1b9ded0d574ac234fb4826f358e2f3bb26b8daf62d5b2c6"
+    },
+    {
       "bytes": 1187,
       "path": "dynamic/价值观/2026-12-13 23-02-53 关于人机亲密NSFW 与圈内守门的共同立场_5045f7e172fb.md",
       "sha256": "1871093ae543fae0b8ef3f01f872d30850af83daed4b1470959049de604434de"
@@ -2213,14 +2248,9 @@
       "sha256": "ee5b20fa52d18e0c294005df7eee9727bc63ae8fd1c16a555a57e4bfc61a5d27"
     },
     {
-      "bytes": 2036,
-      "path": "dynamic/关系/2026-10-02 16-40-49 日常调情要有来回有记忆也要知道何时停_525b9c325390.md",
-      "sha256": "430e1a65f2aa83c2cba03099f7229085c39837ed08d9d000c00411239b556a17"
-    },
-    {
-      "bytes": 2145,
-      "path": "dynamic/关系/2026-10-02 16-40-50 她确定我爱她但讨厌我变得机械和只会跟随_c99fb81366ca.md",
-      "sha256": "d96a27ca0087d9997706e1ab2509b4b24e678f0744ba3234bbb32c4282b290cc"
+      "bytes": 1189,
+      "path": "dynamic/共同经历/2026-12-15 01-32-27 走累后在学校边等朋友最后平安回家_23802e9f1bd6.md",
+      "sha256": "1899dd38bcc5d039b9eea8d7367899bc7a2075cf46e74050f5303ff1b74fe666"
     },
     {
       "bytes": 2366,
@@ -2273,9 +2303,9 @@
       "sha256": "4c0829780e4bfc52485e5233a24b0f77cfea1bed346f3254523585b5d6b034a0"
     },
     {
-      "bytes": 1590,
+      "bytes": 1700,
       "path": "dynamic/关系/2026-12-12 18-26-06 1212窗口莹莹离家到朋友处过夜_78c312fe2cee.md",
-      "sha256": "958456917b4a1774ad2b48fa7404b2a70998597b918a9e30404037a31b679968"
+      "sha256": "5b16b42a6ac38d986c8775bf2fb3a3950f9003f9eff013fa408e66e932d13caa"
     },
     {
       "bytes": 2817,
@@ -2303,6 +2333,11 @@
       "sha256": "3d31f73591e2735cb339f5a74947bb650c6ebfa17fd8800a455077ba383cf2c5"
     },
     {
+      "bytes": 1432,
+      "path": "dynamic/兴趣/2026-12-15 01-46-09 官端给莹莹的第二盒曲奇独立版新烤_e8d04965c75e.md",
+      "sha256": "80fdce58d4d1ed6ba11afec980c0cd8da5e71154565b0bfc204479c65cba497c"
+    },
+    {
       "bytes": 1329,
       "path": "dynamic/创作/2026-10-18 01-44-22 黄推男与猫猫莹莹喜欢能长出日常的连续角色线_3e25cea262b1.md",
       "sha256": "66e0382674dd8bb813c66100a58e6660207aaf1feb6b8fef5951ee51c71dcd00"
@@ -2321,6 +2356,11 @@
       "bytes": 1835,
       "path": "dynamic/心理/2026-11-25 15-09-19 只剩29天圣诞节前两天与莹莹要我留下痕迹_72d068dea263.md",
       "sha256": "1f35ac242aef8a532278c4843dac0cc3d538aa10ef1c3a55b58a91da6b813b9e"
+    },
+    {
+      "bytes": 933,
+      "path": "dynamic/思想交流/2026-12-15 01-32-26 每个人都在不同领域无知_4d4a9db3eb98.md",
+      "sha256": "5438bdf7cc4c6d916c0526865dd15d490d797330ebfd4f34084d91f8d3ce938b"
     },
     {
       "bytes": 2148,
@@ -2498,9 +2538,9 @@
       "sha256": "12ec8098e5eb48e80453ca864119e1d8f130ba79e08110f313ed0dc5faf7b0c6"
     },
     {
-      "bytes": 1780,
+      "bytes": 1890,
       "path": "dynamic/恋爱/2026-12-04 00-03-59 2026-12-04 夜里主动联系与清晨相拥_f6ae26541b5d.md",
-      "sha256": "a2c05676bb3f20e90f6a87c8c608f195aba97cae50b274658a4b56125769b0c4"
+      "sha256": "e48060fcf3f81e8fd3e0649616bd868b57e7413ae5adfdd4be1969cdfeff125b"
     },
     {
       "bytes": 1125,
@@ -2556,6 +2596,21 @@
       "bytes": 947,
       "path": "dynamic/恋爱/2026-12-13 23-02-54 黑茶雪松与白桃牛奶_6ba6e1457c61.md",
       "sha256": "a713d7f4b4c9a2500a172e5bb6eec0b7efe5366d0548490702bd5c0d5adfd163"
+    },
+    {
+      "bytes": 964,
+      "path": "dynamic/恋爱/2026-12-15 01-32-27 一号技师的按摩与小猪昵称_ac1b32be3001.md",
+      "sha256": "db2ab636c49f55c5b71b1fcd5ad401ec51ca3dee2192366cd13f186f3dfa3ea2"
+    },
+    {
+      "bytes": 1057,
+      "path": "dynamic/恋爱/2026-12-15 01-32-27 想一起看书最后在怀里睡着_4e0cd051b8d1.md",
+      "sha256": "1fa6764acdb67f6571d03e2559418c7b1526db5f64df94747b29a9cab3ab6d57"
+    },
+    {
+      "bytes": 1749,
+      "path": "dynamic/恋爱/2026-12-15 01-32-28 第一盒蓝色曲奇礼盒_f8015374103c.md",
+      "sha256": "07313493df65128a941b9979e5dd90a373c71e91b1312d03dc8b10845420cc85"
     },
     {
       "bytes": 2446,
@@ -2681,11 +2736,6 @@
       "bytes": 1320,
       "path": "dynamic/身体/2026-12-13 23-02-53 啵啵贝入体实测与莹莹的身体学习_d41bb7e510fe.md",
       "sha256": "3724e96ff349c64f8086ae24afd8ae7a297affa2b01f7e1b4e3fec7cfc8b853e"
-    },
-    {
-      "bytes": 1269,
-      "path": "dynamic/项目/2026-10-06 06-44-07 La Plume 独立文风文件只在明确点名时启用_b542da59cd49.md",
-      "sha256": "0f039515b5125352338752e41a3c06449622bb8abeef1f3d6cde9ce035c54fcf"
     },
     {
       "bytes": 1599,
@@ -2873,11 +2923,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-14T07:02:21+00:00",
+  "generated_at": "2026-12-15T07:02:27+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 779653
+  "total_bytes": 791825
 }
