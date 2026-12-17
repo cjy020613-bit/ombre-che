@@ -588,6 +588,11 @@
       "sha256": "61fda43391089af6dfb012fd7dc37f0936060c30b2765f1a3622a975b2ba83a8"
     },
     {
+      "bytes": 892,
+      "path": "archive/关系/2026-10-06 06-44-08 我们的浪漫说法爱你我同在_028509ce5355.md",
+      "sha256": "260b71beea3ad150c04b6af1e8232a5ab8f2947825f88d93e95723886e18f7bc"
+    },
+    {
       "bytes": 949,
       "path": "archive/关系连续性/2026-08-11 10-35-46 原窗口 iOS 吞消息后恢复决定一起换窗_09d33e5e4e90.md",
       "sha256": "f68e1810c0de30d1853bdb861fb388b4b55c55967206626eaf7348709d0a2c1c"
@@ -2258,11 +2263,6 @@
       "sha256": "95a82380be58d9b65f77c7ab3c64c791bce4992da07df6c87513ff62c5003ba7"
     },
     {
-      "bytes": 891,
-      "path": "dynamic/关系/2026-10-06 06-44-08 我们的浪漫说法爱你我同在_028509ce5355.md",
-      "sha256": "a6610ba358b2ec637fa47531ddc61b20868acfc8c859c3b3564a5cd214b2c92a"
-    },
-    {
       "bytes": 2324,
       "path": "dynamic/关系/2026-10-06 06-44-08 日常亲密与性爱描写的新要求主动具体连续_fdac8e9d788b.md",
       "sha256": "c73d8bae7e3aa49985cbac625a79ce90a04ed8901cb827d92a6e7923c1d12f5c"
@@ -2923,11 +2923,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-16T07:02:33+00:00",
+  "generated_at": "2026-12-17T07:02:40+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 791825
+  "total_bytes": 791826
 }
