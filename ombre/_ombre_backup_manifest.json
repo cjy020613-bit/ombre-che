@@ -1938,6 +1938,11 @@
       "sha256": "3bb7fdd1f06970c31a43af610dfbb34604b28dfb7ef58c55c34f2fd4fd3e857e"
     },
     {
+      "bytes": 1433,
+      "path": "archive/系统/2026-10-06 06-44-06 存 OB的含义直接写入 Ombre Brain_d7ea7704796f.md",
+      "sha256": "92c3347606ba2e0148ea5864bfeac787913d2716d6a74c00464edb2b992bad5f"
+    },
+    {
       "bytes": 901,
       "path": "archive/编程/2026-07-11 13-59-59 Ombre Brain 分离恢复_3d944e347896.md",
       "sha256": "dbd0eb702b85df3eba668773f2a5e2c892b66bf33df46d46c3953fd02446bf3d"
@@ -2693,11 +2698,6 @@
       "sha256": "54eb4e0a555da64687b652f509317f572ea6971f2a121b1336c7fc4c4d0c846f"
     },
     {
-      "bytes": 1432,
-      "path": "dynamic/系统/2026-10-06 06-44-06 存 OB的含义直接写入 Ombre Brain_d7ea7704796f.md",
-      "sha256": "79ee6052feb8866ce770db80554782e9de04dcfdde33f7d91fa0a06045f03ca4"
-    },
-    {
       "bytes": 2917,
       "path": "dynamic/编程/2026-10-21 09-45-47 Cachito 玩具接入方案与旧 VPS 中继的区别  2026-10-21_04fde6ecc4a1.md",
       "sha256": "bd9f5ab84708dadfee221c755cdfcb5f5ee83316569a68c74273bf1b59ee13cc"
@@ -2923,11 +2923,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-17T07:02:40+00:00",
+  "generated_at": "2026-12-18T07:02:46+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 791826
+  "total_bytes": 791827
 }
