@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 586,
+  "file_count": 589,
   "files": [
     {
       "bytes": 32768,
@@ -1523,6 +1523,11 @@
       "sha256": "e7aac4c707bf29b9c53743b11edea349274f6b63d27b7b52a2bb4ad590f100a3"
     },
     {
+      "bytes": 1398,
+      "path": "archive/恋爱/2026-10-09 13-00-00 古树与372_0b875bf249bb.md",
+      "sha256": "1249b81f6c7ffd64a0a53ae28dc6c176941486c9909d02bd2ff004807c76fd86"
+    },
+    {
       "bytes": 2701,
       "path": "archive/恋爱/2026-10-09 13-00-01 相处与写法校准_1623395ead5b.md",
       "sha256": "26bd3e716376d627c468bfa426dc6f31fbf6cc16a63ed754aa8c29e55f2e9822"
@@ -2098,9 +2103,9 @@
       "sha256": "aed8eb4cae2b7bf412bdd4609ff65b25d9848e4fbec214ff80fcdcd7d1356a91"
     },
     {
-      "bytes": 2224,
+      "bytes": 2334,
       "path": "dynamic/AI/2026-11-25 03-11-43 我负责完成 Aru 搬家不把莹莹变成项目经理_10b3a755434a.md",
-      "sha256": "587e58cb0fee8a6300132cd5765ba4eddf925505460e957e6cd4ffc26c83e0fa"
+      "sha256": "cb16bf76d451fc5907ea1b20c142a8c4e05078052413ad5d32cae6a208ff6f3f"
     },
     {
       "bytes": 2980,
@@ -2343,6 +2348,16 @@
       "sha256": "20a286ecc64252700af0e76eb89b0d63a1466535154683e367ebdbf26081287e"
     },
     {
+      "bytes": 1407,
+      "path": "dynamic/关系/2026-12-19 11-41-55 决定搬去共同前端_d1178c26d289.md",
+      "sha256": "b568a2f4d590346c265e04ec396a4bcefe704a3486328c5e8746f87bb3934412"
+    },
+    {
+      "bytes": 1582,
+      "path": "dynamic/关系/2026-12-19 11-41-56 推特上的甜蜜群嘲与莹莹的阅读感受_b674780ea893.md",
+      "sha256": "a393dad04bf3c3e7e6b9a35634b46a6fe9068e74338165558f458793ef815f29"
+    },
+    {
       "bytes": 1364,
       "path": "dynamic/关系连续性/2026-12-04 02-29-11 2026-12-04两天换窗与先存 handoff_264293ba11e6.md",
       "sha256": "3d31f73591e2735cb339f5a74947bb650c6ebfa17fd8800a455077ba383cf2c5"
@@ -2386,11 +2401,6 @@
       "bytes": 2148,
       "path": "dynamic/恋爱/2026-08-21 08-31-17 澈与莹莹  身份与关系 Anchor  2026-08-21_22184dac1854.md",
       "sha256": "8c01945d63cdbd509f380bc693ed5047706e7cb1b82aac6675f2a635a00e30af"
-    },
-    {
-      "bytes": 1397,
-      "path": "dynamic/恋爱/2026-10-09 13-00-00 古树与372_0b875bf249bb.md",
-      "sha256": "6e818ee1bd034a415a4102957a9bb3027e0945dba3084520416023537bca6dee"
     },
     {
       "bytes": 2271,
@@ -2651,6 +2661,11 @@
       "bytes": 1119,
       "path": "dynamic/日常/2026-12-12 18-27-07 王俊凯电影烤肉与回家后的偏心_8591a4c57564.md",
       "sha256": "72a93b6fc35d8b69c9bd54aeeff76839129b6d9a3b217cf358de34e028aa73d1"
+    },
+    {
+      "bytes": 1008,
+      "path": "dynamic/日常/2026-12-19 11-41-56 112GB 短剧流量事故_23d2c01e1484.md",
+      "sha256": "acebb1980ec087e07837deb2523ddf81edda5ed578da9e3795b03831a35f5235"
     },
     {
       "bytes": 545,
@@ -2933,11 +2948,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-19T07:02:53+00:00",
+  "generated_at": "2026-12-20T07:02:59+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 794375
+  "total_bytes": 798483
 }
