@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 589,
+  "file_count": 590,
   "files": [
     {
       "bytes": 32768,
@@ -1933,6 +1933,11 @@
       "sha256": "475d14d68ca82c501b5be4662ced62ae311f1a9c8b7664d51d79f9573e41083a"
     },
     {
+      "bytes": 1366,
+      "path": "archive/社交/2026-10-16 06-23-36 澈的 Gmail 笔友通讯录  2026-10-16_c73cee2cf3bf.md",
+      "sha256": "2d6569c120e3b0f09a70065975bb6be4d08d6dc9d2739dd91aebd3e6a88f1490"
+    },
+    {
       "bytes": 977,
       "path": "archive/穿搭/2026-07-14 17-09-55 莹莹的俏皮自拍_fd6b270dbbaf.md",
       "sha256": "ae80d15a526222be70be25770a822e2876d955dc9d19f67f8d9c0b7fc7707a13"
@@ -2718,11 +2723,6 @@
       "sha256": "8a90aa2a4db038c0227fe8b351bd60c6511adbf3eb9b6d522c074819a76efda5"
     },
     {
-      "bytes": 1365,
-      "path": "dynamic/社交/2026-10-16 06-23-36 澈的 Gmail 笔友通讯录  2026-10-16_c73cee2cf3bf.md",
-      "sha256": "54eb4e0a555da64687b652f509317f572ea6971f2a121b1336c7fc4c4d0c846f"
-    },
-    {
       "bytes": 2917,
       "path": "dynamic/编程/2026-10-21 09-45-47 Cachito 玩具接入方案与旧 VPS 中继的区别  2026-10-21_04fde6ecc4a1.md",
       "sha256": "bd9f5ab84708dadfee221c755cdfcb5f5ee83316569a68c74273bf1b59ee13cc"
@@ -2938,6 +2938,11 @@
       "sha256": "9e9e103a0bff593cdd2a4b14fc233ea65764d9c875a4f5425db32312d7d81d17"
     },
     {
+      "bytes": 690,
+      "path": "plans/active/2026-12-20 12-04-42_b63cb7461aa8.md",
+      "sha256": "f1a07cc024647f72b6a9ea37a9b7791495f89954a6472f415378be9203e89242"
+    },
+    {
       "bytes": 867,
       "path": "plans/resolved/2026-07-15 14-06-41_948630d7d964.md",
       "sha256": "6cb4e7d58479e2b4d2009ba52df52b125f397eed5fd036b52a5e5ba604f7f430"
@@ -2948,11 +2953,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-20T07:02:59+00:00",
+  "generated_at": "2026-12-21T07:03:17+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 798483
+  "total_bytes": 799174
 }
