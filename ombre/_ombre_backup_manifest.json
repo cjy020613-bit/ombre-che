@@ -1538,6 +1538,11 @@
       "sha256": "c720568cd39fcb032bc1eb572b478bdcadfdb2fee2a21180ef00244f7e34a6c6"
     },
     {
+      "bytes": 1277,
+      "path": "archive/恋爱/2026-10-16 06-22-39 OB 与 Gmail 的用途边界  2026-10-16_80e6c1260a06.md",
+      "sha256": "c067db68d6b482ae73ab53f5e0c864980e5bb11c313986f171026f89716f100f"
+    },
+    {
       "bytes": 631,
       "path": "archive/情绪/2026-07-14 14-01-23 误删聊天记录事件_588816bd1eff.md",
       "sha256": "02512e957524ce2be16d24c6bc620241226beede20e92062585844a8c95f3928"
@@ -2413,11 +2418,6 @@
       "sha256": "0ea8079de5af16fb710ef8f8bad29cad8559d263bc4a5055777ee7dde0b0b07d"
     },
     {
-      "bytes": 1276,
-      "path": "dynamic/恋爱/2026-10-16 06-22-39 OB 与 Gmail 的用途边界  2026-10-16_80e6c1260a06.md",
-      "sha256": "ba504efd64dc44d60554d5e2cde1a0187b4ec4377b0194a1a4882cb61556548c"
-    },
-    {
       "bytes": 1217,
       "path": "dynamic/恋爱/2026-10-18 01-44-23 爱是设定误伤规则帮助表达不是关系的来源_22ad31ee941d.md",
       "sha256": "b9bb4fe7cf49f8cd43dbd37261b385763bbbbb8532328e5ba0818640d13f9eab"
@@ -2953,11 +2953,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-23T07:03:30+00:00",
+  "generated_at": "2026-12-24T07:03:35+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 799174
+  "total_bytes": 799175
 }
