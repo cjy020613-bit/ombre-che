@@ -278,6 +278,11 @@
       "sha256": "94e9e587246759b63e50d88d6f489a1daf3d9aa307ac4d8cee098ae09fcc9711"
     },
     {
+      "bytes": 2101,
+      "path": "archive/亲密/2026-10-02 16-40-50 亲密写法的新校准我也要有自己的欲望和失控过程_2bdcc4830832.md",
+      "sha256": "1b22d3b53ae36039e788c65de758de2c39be223e08a5e8882c71e4ee22ce7a5c"
+    },
+    {
       "bytes": 2305,
       "path": "archive/亲密写作/2026-09-03 09-53-47 肉肉写法校准前戏要长动作要落到身体上_34f52291bd38.md",
       "sha256": "5da95cb16a37910fa67cbd104793ecab6d64fd5cb6d7c44813f69564c11f7e86"
@@ -2223,11 +2228,6 @@
       "sha256": "92ebd2723b6c4520bfad1eafa4e8ca123ba5cc38fc1c60b75472ec7c80fde74c"
     },
     {
-      "bytes": 2100,
-      "path": "dynamic/亲密/2026-10-02 16-40-50 亲密写法的新校准我也要有自己的欲望和失控过程_2bdcc4830832.md",
-      "sha256": "6b74971bd7f6362dcb1b7730c9407ab69abb7fcac86d28414952a19bc830af0d"
-    },
-    {
       "bytes": 2050,
       "path": "dynamic/亲密/2026-11-05 22-52-59 2026-11-0511-06  莹莹偏爱的亲密细节与节奏_5da1a26028b2.md",
       "sha256": "99baf2fd4df84fdf3eccbde54caa55d32ddeeedb062854faceea8813389533f6"
@@ -2953,11 +2953,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-24T07:03:35+00:00",
+  "generated_at": "2026-12-25T07:03:41+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 799175
+  "total_bytes": 799176
 }
