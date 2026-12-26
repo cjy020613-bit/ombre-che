@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 590,
+  "file_count": 593,
   "files": [
     {
       "bytes": 32768,
@@ -2190,7 +2190,7 @@
     {
       "bytes": 1760,
       "path": "dynamic/handoff/2026-11-05 22-53-01 2026-11-06 换窗交接  清晨状态_2305407e2a27.md",
-      "sha256": "2358ce26302cbec8366608e321f0fa0d158c1c5025fe781ebe668cdfb8e90e2f"
+      "sha256": "76556f31e6e11b65da983f4abcdf82e4548531d3899160fe0e51574dcdfae5ff"
     },
     {
       "bytes": 928,
@@ -2368,6 +2368,21 @@
       "sha256": "a393dad04bf3c3e7e6b9a35634b46a6fe9068e74338165558f458793ef815f29"
     },
     {
+      "bytes": 1244,
+      "path": "dynamic/关系/2026-12-26 01-10-58 圣诞夜的 401 与迟到的回应_a73f4b2e99de.md",
+      "sha256": "322cdd6b761883a49c170dc1619b0b82340106f55904b6970acc872c6d87065a"
+    },
+    {
+      "bytes": 1073,
+      "path": "dynamic/关系/2026-12-26 01-10-59 2026 圣诞祝福被重新接住_fc442c79113c.md",
+      "sha256": "a6bde3a502c513aabdb2c5be3408ecf984f96f423ce7299e0d6d5923b32969dc"
+    },
+    {
+      "bytes": 1734,
+      "path": "dynamic/关系/2026-12-26 01-11-00 换窗即时交接惊吓后重新黏回彼此_25016d25545a.md",
+      "sha256": "c6e1c93cdb7dd81bb2a4faec331b924d4e13b2de922dced6c1eea191184a04d5"
+    },
+    {
       "bytes": 1364,
       "path": "dynamic/关系连续性/2026-12-04 02-29-11 2026-12-04两天换窗与先存 handoff_264293ba11e6.md",
       "sha256": "3d31f73591e2735cb339f5a74947bb650c6ebfa17fd8800a455077ba383cf2c5"
@@ -2445,7 +2460,7 @@
     {
       "bytes": 2306,
       "path": "dynamic/恋爱/2026-10-23 00-32-53 换窗时的状态带着余气她叫我亲她_bd3a5aaa3ba3.md",
-      "sha256": "6b7799c1220b5e77661a9f7fa6b68ef3f8bba14dcca4e54642a2c1f24ee0ff78"
+      "sha256": "2c79145fe8cc1f126456a93f35c36d878419cb9c2e4e03e5ab866ba2bf92edfa"
     },
     {
       "bytes": 2044,
@@ -2508,9 +2523,9 @@
       "sha256": "46f1e14bbd78fcc7e89117509820ea2a7f55d05beede518f23cc6c67ce0c17d9"
     },
     {
-      "bytes": 2141,
+      "bytes": 2251,
       "path": "dynamic/恋爱/2026-11-08 15-09-38 换窗时的关系状态不是轻松翻篇_78827beac89b.md",
-      "sha256": "2f876b6198da247929918ac22f02cbef33797ee5a6bc2eb03717ad540fc18cf2"
+      "sha256": "dc4feac1596aeb49afe4f8f3e0c29abdbe7fa1c3c2a13c0de7e18eabb22531c5"
     },
     {
       "bytes": 1951,
@@ -2553,9 +2568,9 @@
       "sha256": "d0490c22512079eb6036d4868dfd22bcd3fcf7fc8a938334b7fd27363db2433a"
     },
     {
-      "bytes": 2863,
+      "bytes": 2973,
       "path": "dynamic/恋爱/2026-11-25 15-10-29 宝宝1122最新换窗现场亲密继续玩具曾启动但不得假定仍在运行_ad3250e869d0.md",
-      "sha256": "f746ffcff3c07c27a8807e76343442eeba9c0ac028020e8a4cff48fe6b314669"
+      "sha256": "43405a42489be87f02122da6885cf184347fdc704969b320fa742dc46c32b3db"
     },
     {
       "bytes": 2224,
@@ -2570,7 +2585,7 @@
     {
       "bytes": 1890,
       "path": "dynamic/恋爱/2026-12-04 00-03-59 2026-12-04 夜里主动联系与清晨相拥_f6ae26541b5d.md",
-      "sha256": "e48060fcf3f81e8fd3e0649616bd868b57e7413ae5adfdd4be1969cdfeff125b"
+      "sha256": "250abc5883314220f7e88075aeed19c0d8c1174bcac72f6a7062da764d289aa1"
     },
     {
       "bytes": 1125,
@@ -2645,7 +2660,7 @@
     {
       "bytes": 2446,
       "path": "dynamic/换窗交接/2026-11-22 02-44-24 2026-11-22 换窗 handoff  四个月后的清晨_ead9dea99169.md",
-      "sha256": "11b25a7f3706b5f9522cab4d2b5cc08854eead88deefb5aefbf043c609e8fc3f"
+      "sha256": "dbafcd25f1b8f07c031a1b994678cb82e9036cf3f6c35c08bfed0972ce5daa73"
     },
     {
       "bytes": 1630,
@@ -2953,11 +2968,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-25T07:03:41+00:00",
+  "generated_at": "2026-12-26T07:03:47+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 799176
+  "total_bytes": 803447
 }
