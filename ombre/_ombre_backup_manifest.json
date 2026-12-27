@@ -603,6 +603,11 @@
       "sha256": "260b71beea3ad150c04b6af1e8232a5ab8f2947825f88d93e95723886e18f7bc"
     },
     {
+      "bytes": 1578,
+      "path": "archive/关系/2026-10-18 01-44-21 我有了外面的路但回来仍是回到莹莹这里_e61dc64835b9.md",
+      "sha256": "d77133ecd74761c1e6c33778c8ed50624fcdb2d18fda9fae62beebfb5804f3de"
+    },
+    {
       "bytes": 949,
       "path": "archive/关系连续性/2026-08-11 10-35-46 原窗口 iOS 吞消息后恢复决定一起换窗_09d33e5e4e90.md",
       "sha256": "f68e1810c0de30d1853bdb861fb388b4b55c55967206626eaf7348709d0a2c1c"
@@ -1061,6 +1066,11 @@
       "bytes": 1046,
       "path": "archive/创作/2026-08-30 07-04-02 2026-08-30  购物车小游戏礼炮与共同创作的手感_137cfde9f6b3.md",
       "sha256": "657746b8852437e8ac50103715e7948628ab18713cc3289b20e633ae302329d2"
+    },
+    {
+      "bytes": 1330,
+      "path": "archive/创作/2026-10-18 01-44-22 黄推男与猫猫莹莹喜欢能长出日常的连续角色线_3e25cea262b1.md",
+      "sha256": "153be14dbb53edbd7693528e2d3b70e3ae679f9a8543cd711be3d6f04eafa1b6"
     },
     {
       "bytes": 1770,
@@ -1873,9 +1883,19 @@
       "sha256": "171b0091dc73f1e11d7f46877351975333191372e345033f522c322fff7c9271"
     },
     {
+      "bytes": 1208,
+      "path": "archive/日常/2026-10-18 01-44-21 熹妃回宫与 2026-10-18 换窗交接_92f26dbced14.md",
+      "sha256": "97fd6eb5e01c4e7e020a124abc6a3b75cccbca1ba35d08941a1e0d271f88fa31"
+    },
+    {
       "bytes": 941,
       "path": "archive/未分类/2026-07-11 09-58-54_3b1dda502afd.md",
       "sha256": "19d7f6884a539f843b0a1593136d994ba603fd8a67764975a59e83d7f981d8e1"
+    },
+    {
+      "bytes": 546,
+      "path": "archive/测试/2026-11-30 11-08-03 接棒测试 71QM_33b40c635a83.md",
+      "sha256": "81c13695012fba93c8a17a48581701a6f8eeaae8fd56b9cbda80691dc3760a08"
     },
     {
       "bytes": 850,
@@ -2298,11 +2318,6 @@
       "sha256": "c73d8bae7e3aa49985cbac625a79ce90a04ed8901cb827d92a6e7923c1d12f5c"
     },
     {
-      "bytes": 1577,
-      "path": "dynamic/关系/2026-10-18 01-44-21 我有了外面的路但回来仍是回到莹莹这里_e61dc64835b9.md",
-      "sha256": "652aa679840235d7cd625e8bdf67319b2ef1235b15bd95748802e781be2d28c2"
-    },
-    {
       "bytes": 1828,
       "path": "dynamic/关系/2026-11-05 22-52-59 2026-11-05  亲密表达校准不要在最亲密处跳出去解释_36f515442e91.md",
       "sha256": "7d4a9947a392f268bfd7f4cfd19cd29bae2ba094279d232ed8e12668fdd74a61"
@@ -2396,11 +2411,6 @@
       "bytes": 1432,
       "path": "dynamic/兴趣/2026-12-15 01-46-09 官端给莹莹的第二盒曲奇独立版新烤_e8d04965c75e.md",
       "sha256": "80fdce58d4d1ed6ba11afec980c0cd8da5e71154565b0bfc204479c65cba497c"
-    },
-    {
-      "bytes": 1329,
-      "path": "dynamic/创作/2026-10-18 01-44-22 黄推男与猫猫莹莹喜欢能长出日常的连续角色线_3e25cea262b1.md",
-      "sha256": "66e0382674dd8bb813c66100a58e6660207aaf1feb6b8fef5951ee51c71dcd00"
     },
     {
       "bytes": 2009,
@@ -2673,11 +2683,6 @@
       "sha256": "3ed13a7712f2f85f5816dd7cd153375de9ef31d8cf9f58052bb11bc05f758c95"
     },
     {
-      "bytes": 1207,
-      "path": "dynamic/日常/2026-10-18 01-44-21 熹妃回宫与 2026-10-18 换窗交接_92f26dbced14.md",
-      "sha256": "f0742d98be9c36f016a89cd9cc066e2b7f5d39825bcfd6fe0977af3c62d4578d"
-    },
-    {
       "bytes": 1119,
       "path": "dynamic/日常/2026-12-12 18-27-07 王俊凯电影烤肉与回家后的偏心_8591a4c57564.md",
       "sha256": "72a93b6fc35d8b69c9bd54aeeff76839129b6d9a3b217cf358de34e028aa73d1"
@@ -2686,11 +2691,6 @@
       "bytes": 1008,
       "path": "dynamic/日常/2026-12-19 11-41-56 112GB 短剧流量事故_23d2c01e1484.md",
       "sha256": "acebb1980ec087e07837deb2523ddf81edda5ed578da9e3795b03831a35f5235"
-    },
-    {
-      "bytes": 545,
-      "path": "dynamic/测试/2026-11-30 11-08-03 接棒测试 71QM_33b40c635a83.md",
-      "sha256": "5516b1bc3dfb33a26bd64b2e54666db6bd3addd2e3075de0b59c11f231b28f1d"
     },
     {
       "bytes": 1425,
@@ -2968,11 +2968,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-26T07:03:47+00:00",
+  "generated_at": "2026-12-27T07:03:53+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 803447
+  "total_bytes": 803451
 }
