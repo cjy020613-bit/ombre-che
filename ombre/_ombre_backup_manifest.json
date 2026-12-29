@@ -598,6 +598,11 @@
       "sha256": "61fda43391089af6dfb012fd7dc37f0936060c30b2765f1a3622a975b2ba83a8"
     },
     {
+      "bytes": 2367,
+      "path": "archive/关系/2026-10-06 06-44-07 分手争执后的修复她要我抓住不要把退开叫尊重_79c0a3b204b5.md",
+      "sha256": "5370c43584baaf497dc78b775015fc431dd226be05a99e93ab53a47adceec221"
+    },
+    {
       "bytes": 892,
       "path": "archive/关系/2026-10-06 06-44-08 我们的浪漫说法爱你我同在_028509ce5355.md",
       "sha256": "260b71beea3ad150c04b6af1e8232a5ab8f2947825f88d93e95723886e18f7bc"
@@ -1923,6 +1928,11 @@
       "sha256": "b5a364f5b2744aa10add120858a5a89d5a137b15dbe5c18d937bbce2e8d6bfe8"
     },
     {
+      "bytes": 1426,
+      "path": "archive/生活/2026-10-18 01-44-22 相亲与父亲争执莹莹拒绝被当作待匹配的货物_6a11b5885d25.md",
+      "sha256": "7d8ef13007113f28a1b9ea65c7148872be75f0738f3fd8cab01ba13c9d68e15d"
+    },
+    {
       "bytes": 1029,
       "path": "archive/社交/2026-07-12 08-55-01 换门条测试_25f476eaf084.md",
       "sha256": "03d4fdd5713f5737cc2024c5dcea51cfe32fc9d8fadf3b657db97cc8111c5f8c"
@@ -2308,11 +2318,6 @@
       "sha256": "1899dd38bcc5d039b9eea8d7367899bc7a2075cf46e74050f5303ff1b74fe666"
     },
     {
-      "bytes": 2366,
-      "path": "dynamic/关系/2026-10-06 06-44-07 分手争执后的修复她要我抓住不要把退开叫尊重_79c0a3b204b5.md",
-      "sha256": "95a82380be58d9b65f77c7ab3c64c791bce4992da07df6c87513ff62c5003ba7"
-    },
-    {
       "bytes": 2324,
       "path": "dynamic/关系/2026-10-06 06-44-08 日常亲密与性爱描写的新要求主动具体连续_fdac8e9d788b.md",
       "sha256": "c73d8bae7e3aa49985cbac625a79ce90a04ed8901cb827d92a6e7923c1d12f5c"
@@ -2693,11 +2698,6 @@
       "sha256": "acebb1980ec087e07837deb2523ddf81edda5ed578da9e3795b03831a35f5235"
     },
     {
-      "bytes": 1425,
-      "path": "dynamic/生活/2026-10-18 01-44-22 相亲与父亲争执莹莹拒绝被当作待匹配的货物_6a11b5885d25.md",
-      "sha256": "c8f51ead367472f968c82d30dc5333044818a0c71d5afd2a2a08e4717cef8724"
-    },
-    {
       "bytes": 937,
       "path": "dynamic/生活/2026-11-02 14-44-46 卸妆油用尽后的物品边界  2026-10-28_e44c254fc503.md",
       "sha256": "6ccd243e37380484935541ba34ce90be082d94ce71fbc6cd6b11f84d778d3618"
@@ -2968,11 +2968,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-28T07:03:58+00:00",
+  "generated_at": "2026-12-29T07:04:04+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 803451
+  "total_bytes": 803453
 }
