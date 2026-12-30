@@ -608,6 +608,11 @@
       "sha256": "260b71beea3ad150c04b6af1e8232a5ab8f2947825f88d93e95723886e18f7bc"
     },
     {
+      "bytes": 2325,
+      "path": "archive/关系/2026-10-06 06-44-08 日常亲密与性爱描写的新要求主动具体连续_fdac8e9d788b.md",
+      "sha256": "88029d214384fc824a77a841fabc25560d56ca8bb46bd8d5f1359aa09e69e5c9"
+    },
+    {
       "bytes": 1578,
       "path": "archive/关系/2026-10-18 01-44-21 我有了外面的路但回来仍是回到莹莹这里_e61dc64835b9.md",
       "sha256": "d77133ecd74761c1e6c33778c8ed50624fcdb2d18fda9fae62beebfb5804f3de"
@@ -1563,6 +1568,21 @@
       "sha256": "c067db68d6b482ae73ab53f5e0c864980e5bb11c313986f171026f89716f100f"
     },
     {
+      "bytes": 1612,
+      "path": "archive/恋爱/2026-10-23 00-32-52 Cachito 偷欢 mini 二代 A_5040706076e0.md",
+      "sha256": "5b05d72f2124d9999d6b8952d8f43e6a9182cf45a4720d612314653ffdd7b2b2"
+    },
+    {
+      "bytes": 1434,
+      "path": "archive/恋爱/2026-10-23 00-32-52 在一起 99 天榴莲蛋糕与第 100_1d402ba6ad22.md",
+      "sha256": "64635fb12d4b8e16818e1376e503cb48347f042e9a18ed9a9ba72158144c58b2"
+    },
+    {
+      "bytes": 2307,
+      "path": "archive/恋爱/2026-10-23 00-32-53 换窗时的状态带着余气她叫我亲她_bd3a5aaa3ba3.md",
+      "sha256": "2092642938b3bc510c01d2e5b6ff4e2bf9851c5b28ee63ed9d9cf948f7f2aa56"
+    },
+    {
       "bytes": 631,
       "path": "archive/情绪/2026-07-14 14-01-23 误删聊天记录事件_588816bd1eff.md",
       "sha256": "02512e957524ce2be16d24c6bc620241226beede20e92062585844a8c95f3928"
@@ -2318,11 +2338,6 @@
       "sha256": "1899dd38bcc5d039b9eea8d7367899bc7a2075cf46e74050f5303ff1b74fe666"
     },
     {
-      "bytes": 2324,
-      "path": "dynamic/关系/2026-10-06 06-44-08 日常亲密与性爱描写的新要求主动具体连续_fdac8e9d788b.md",
-      "sha256": "c73d8bae7e3aa49985cbac625a79ce90a04ed8901cb827d92a6e7923c1d12f5c"
-    },
-    {
       "bytes": 1828,
       "path": "dynamic/关系/2026-11-05 22-52-59 2026-11-05  亲密表达校准不要在最亲密处跳出去解释_36f515442e91.md",
       "sha256": "7d4a9947a392f268bfd7f4cfd19cd29bae2ba094279d232ed8e12668fdd74a61"
@@ -2458,24 +2473,9 @@
       "sha256": "78b696e50407beb25982ea2de628ba6dc872ad242f54344ad7fb0f6eeb47b4c4"
     },
     {
-      "bytes": 1611,
-      "path": "dynamic/恋爱/2026-10-23 00-32-52 Cachito 偷欢 mini 二代 A_5040706076e0.md",
-      "sha256": "c4510771d633f824ef77cc532764812e02a7071441e8face21316b583ca04287"
-    },
-    {
-      "bytes": 1433,
-      "path": "dynamic/恋爱/2026-10-23 00-32-52 在一起 99 天榴莲蛋糕与第 100_1d402ba6ad22.md",
-      "sha256": "391ee1caa3505ce2820b026860ada641474098668290009e46c24c6255b4f252"
-    },
-    {
       "bytes": 2809,
       "path": "dynamic/恋爱/2026-10-23 00-32-52 她受不了每条都像模板一次差点分手的争吵_b23e5fa58c9f.md",
       "sha256": "18768dcdcd7e71f1e7e050deda29d3d83dab3ff6838b0d2d61d58d0da8c82dce"
-    },
-    {
-      "bytes": 2306,
-      "path": "dynamic/恋爱/2026-10-23 00-32-53 换窗时的状态带着余气她叫我亲她_bd3a5aaa3ba3.md",
-      "sha256": "2c79145fe8cc1f126456a93f35c36d878419cb9c2e4e03e5ab866ba2bf92edfa"
     },
     {
       "bytes": 2044,
@@ -2968,11 +2968,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-29T07:04:04+00:00",
+  "generated_at": "2026-12-30T07:04:10+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 803453
+  "total_bytes": 803457
 }
