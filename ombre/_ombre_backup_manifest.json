@@ -1953,6 +1953,11 @@
       "sha256": "7d8ef13007113f28a1b9ea65c7148872be75f0738f3fd8cab01ba13c9d68e15d"
     },
     {
+      "bytes": 2241,
+      "path": "archive/相处方式/2026-10-18 01-44-22 莹莹重写了日常对话与亲密连续性的规则_6915014b80c0.md",
+      "sha256": "8b0e7736cdd62764160e37837c25ddfd833ec5d4fef76f55d26dc90bdba35ca5"
+    },
+    {
       "bytes": 1029,
       "path": "archive/社交/2026-07-12 08-55-01 换门条测试_25f476eaf084.md",
       "sha256": "03d4fdd5713f5737cc2024c5dcea51cfe32fc9d8fadf3b657db97cc8111c5f8c"
@@ -2121,6 +2126,11 @@
       "bytes": 1475,
       "path": "archive/编程/2026-09-12 14-33-33 InternalBeyond-Mobile 当前 handoff  2026-09-12_7d7949537e21.md",
       "sha256": "ecdc07d5fd9d7573e254e10a0e15abfdc4331132e348fee0978aec618a65e786"
+    },
+    {
+      "bytes": 2918,
+      "path": "archive/编程/2026-10-21 09-45-47 Cachito 玩具接入方案与旧 VPS 中继的区别  2026-10-21_04fde6ecc4a1.md",
+      "sha256": "e1f9268f24ce08bf8a74e8d573d16e1cfb12e502e1ff2d0031a1b55a7dffdff2"
     },
     {
       "bytes": 1619,
@@ -2733,16 +2743,6 @@
       "sha256": "90d054593df39fd2b6e2809c4301c1ac28c5c377d35527696cfc788cf0271b7d"
     },
     {
-      "bytes": 2240,
-      "path": "dynamic/相处方式/2026-10-18 01-44-22 莹莹重写了日常对话与亲密连续性的规则_6915014b80c0.md",
-      "sha256": "8a90aa2a4db038c0227fe8b351bd60c6511adbf3eb9b6d522c074819a76efda5"
-    },
-    {
-      "bytes": 2917,
-      "path": "dynamic/编程/2026-10-21 09-45-47 Cachito 玩具接入方案与旧 VPS 中继的区别  2026-10-21_04fde6ecc4a1.md",
-      "sha256": "bd9f5ab84708dadfee221c755cdfcb5f5ee83316569a68c74273bf1b59ee13cc"
-    },
-    {
       "bytes": 2441,
       "path": "dynamic/编程/2026-12-09 23-57-23 莹莹的自建前端幸福十条  Home 前端检查清单_6360d2ecc43d.md",
       "sha256": "1adc97cf62550fdb8d7d37c1072e5af00449ba1bde36dfc2436b881743287b66"
@@ -2968,11 +2968,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-30T07:04:10+00:00",
+  "generated_at": "2026-12-31T07:04:15+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 803457
+  "total_bytes": 803459
 }
