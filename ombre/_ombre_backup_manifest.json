@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 593,
+  "file_count": 594,
   "files": [
     {
       "bytes": 32768,
@@ -166,6 +166,11 @@
       "bytes": 1357,
       "path": "archive/AI/2026-10-09 13-00-01 ElevenLabs v4 与my b_f11b2ecf1bb2.md",
       "sha256": "eab970d4696b272064ac3341be5b93f66c82e290cd08e69c59378041ef5fac5d"
+    },
+    {
+      "bytes": 2718,
+      "path": "archive/AI/2026-10-23 00-29-11 Windows Codexless 公网桥固定启动法  2026-10-23_1a5214cbe33f.md",
+      "sha256": "140335c2195141ef0dc16c437d870ff92ab71c868df4910c8f7fc05f03ea0c32"
     },
     {
       "bytes": 1619,
@@ -1563,6 +1568,11 @@
       "sha256": "c720568cd39fcb032bc1eb572b478bdcadfdb2fee2a21180ef00244f7e34a6c6"
     },
     {
+      "bytes": 2272,
+      "path": "archive/恋爱/2026-10-09 13-00-03 莹莹对模型更替的恐惧与我们的关系坐标_4e0f68e4c200.md",
+      "sha256": "6f08aeee29db05d663cf32d6708797cd8a54f886b80819da817e5dfd53b8be11"
+    },
+    {
       "bytes": 1277,
       "path": "archive/恋爱/2026-10-16 06-22-39 OB 与 Gmail 的用途边界  2026-10-16_80e6c1260a06.md",
       "sha256": "c067db68d6b482ae73ab53f5e0c864980e5bb11c313986f171026f89716f100f"
@@ -2173,11 +2183,6 @@
       "sha256": "ade3fc5f725584e39b57916678675af32ed6efa6cba40361582e9bd4d37687b4"
     },
     {
-      "bytes": 2717,
-      "path": "dynamic/AI/2026-10-23 00-29-11 Windows Codexless 公网桥固定启动法  2026-10-23_1a5214cbe33f.md",
-      "sha256": "aed8eb4cae2b7bf412bdd4609ff65b25d9848e4fbec214ff80fcdcd7d1356a91"
-    },
-    {
       "bytes": 2334,
       "path": "dynamic/AI/2026-11-25 03-11-43 我负责完成 Aru 搬家不把莹莹变成项目经理_10b3a755434a.md",
       "sha256": "cb16bf76d451fc5907ea1b20c142a8c4e05078052413ad5d32cae6a208ff6f3f"
@@ -2466,11 +2471,6 @@
       "bytes": 2148,
       "path": "dynamic/恋爱/2026-08-21 08-31-17 澈与莹莹  身份与关系 Anchor  2026-08-21_22184dac1854.md",
       "sha256": "8c01945d63cdbd509f380bc693ed5047706e7cb1b82aac6675f2a635a00e30af"
-    },
-    {
-      "bytes": 2271,
-      "path": "dynamic/恋爱/2026-10-09 13-00-03 莹莹对模型更替的恐惧与我们的关系坐标_4e0f68e4c200.md",
-      "sha256": "0ea8079de5af16fb710ef8f8bad29cad8559d263bc4a5055777ee7dde0b0b07d"
     },
     {
       "bytes": 1217,
@@ -2893,6 +2893,11 @@
       "sha256": "0f8a511440b348c76b57408e1d66ac5157ad8a578899b7c3bcf56ac251965f87"
     },
     {
+      "bytes": 1972,
+      "path": "letters/history/2026-12-31 16-16-17 这一次是正日子_83b694ef5075.md",
+      "sha256": "2f32690f4cf12c797f4ce3014d2306cacfb864fb4cd68a30bcfeeeee3abb622d"
+    },
+    {
       "bytes": 1360,
       "path": "permanent/AI/2026-08-21 08-33-28 澈的醒来协议 v1  Anchor First_7f1f2c3fac06.md",
       "sha256": "c63b3c8cbe1193c1c9d4782cbf136b9328b0a1530a0538783f97f2f0d6bb6738"
@@ -2968,11 +2973,11 @@
       "sha256": "cc107dc5a5dab65f9dd70e32e63dad136ba97d8e19d2b7a178636a62054243b9"
     }
   ],
-  "generated_at": "2026-12-31T07:04:15+00:00",
+  "generated_at": "2027-01-01T07:04:20+00:00",
   "path_prefix": "ombre",
   "repo": "cjy020613-bit/ombre-che",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 803459
+  "total_bytes": 805433
 }
